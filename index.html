@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>天生的加速主義者，想替 AI 設一道上限：Sam Altman 談奇點前夕、數學、agent 群與新文藝復興</title>
+<meta name="description" content="Sam Altman 說自己是天生的技術加速主義者，卻主張要有限制 AI 比人聰明多少的共同上限。本文整理他在 a16z 對談裡對密碼學、時間壓縮、數學突破、agent 群、機器人與公眾情緒的看法，並把數字與官方資料的落差集中在一節。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="天生的加速主義者，想替 AI 設一道上限：Sam Altman 談奇點前夕、數學、agent 群與新文藝復興">
+<meta property="og:description" content="Sam Altman 說自己是天生的技術加速主義者，卻主張要有限制 AI 比人聰明多少的共同上限。本文整理他在 a16z 對談裡對密碼學、時間壓縮、數學突破、agent 群、機器人與公眾情緒的看法，並把數字與官方資料的落差集中在一節。">
+<meta property="og:image" content="https://lushinshang.github.io/sam-altman-eve-of-singularity/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="概念插畫：一邊是快速轉動的機械齒輪與光點，一邊是緩慢走在小路上的人，兩者之間隔著一道細細的刻度線。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="天生的加速主義者，想替 AI 設一道上限：Sam Altman 談奇點前夕、數學、agent 群與新文藝復興">
+<meta name="twitter:description" content="Sam Altman 說自己是天生的技術加速主義者，卻主張要有限制 AI 比人聰明多少的共同上限。本文整理他在 a16z 對談裡對密碼學、時間壓縮、數學突破、agent 群、機器人與公眾情緒的看法，並把數字與官方資料的落差集中在一節。">
+<meta name="twitter:image" content="https://lushinshang.github.io/sam-altman-eve-of-singularity/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/sam-altman-eve-of-singularity/">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="三十秒版">重點</a></li><li><a href="#sec-2" title="講者是誰，站在什麼位置">講者</a></li><li><a href="#sec-3" title="一、先從密碼學談起：數學進步，舊鎖不一定撐得住">密碼學</a></li><li><a href="#sec-4" title="二、時間變怪了：機器用機器的速度，人用人的速度">時間</a></li><li><a href="#sec-5" title="三、「天生的加速主義者」為什麼要談上限">上限</a></li><li><a href="#sec-6" title="四、數學是這一年的證據">數學</a></li><li><a href="#sec-7" title="五、新文藝復興，還是工業革命的重演">文藝復興</a></li><li><a href="#sec-8" title="六、agent 群、重度使用者，與「奇點前夕」">agent 群</a></li><li><a href="#sec-9" title="七、機器人：還沒有它的 ChatGPT 時刻，以及「別發瘋」">機器人</a></li><li><a href="#sec-10" title="八、美國人為什麼不愛 AI">公眾情緒</a></li><li><a href="#sec-11" title="九、引用前要知道的落差">落差</a></li><li><a href="#sec-12" title="重點結論">結論</a></li><li><a href="#sec-13" title="製作說明">製作說明</a></li><li><a href="#sec-14" title="來源清單">來源</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">深度導讀</p>
+<h1>天生的加速主義者，想替 AI 設一道上限：Sam Altman 談奇點前夕、數學、agent 群與新文藝復興</h1>
+<p class="lede">a16z 對談：Sam Altman 與 Ben Horowitz、Erik Torenberg（2026-12-06 上傳，46:29）</p>
+<p class="byline">整理：2026-12-07　資料截至 2026-12-07</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>本導讀的分析與撰稿由 AI 模型完成，不是人類分析，也沒有經過人工逐句校稿，見〈製作說明〉。</p></aside>
+<p>引言附影片時間戳，可點開對照原音；全文中譯見<a href="translation-zh.html">繁中譯文頁</a>，中英對照可用<a href="player.html">雙語播放器</a>。</p>
+<p>Sam Altman 說自己是「天生的技術加速主義者」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=586s" target="_blank" rel="noopener noreferrer">09:46</a>）。可是在這場對談裡，他主張要有一道共同的上限，約束 AI 能比人聰明多少，並把這個結論稱作「令人遺憾的」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=599s" target="_blank" rel="noopener noreferrer">09:59</a>）。理由很直接：他對「按下完整 RSI（遞迴自我改進，指 AI 自己改進自己）的按鈕、而人類什麼都沒出事」這件事，信心區間不算高（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=612s" target="_blank" rel="noopener noreferrer">10:12</a>）。</p>
+<p>這場對談由 a16z 共同創辦人 Ben Horowitz 與主持人 Erik Torenberg 對 Altman，從密碼學、數學突破，一路談到機器人與美國人為什麼不愛 AI。</p>
+<figure class="hero-figure"><picture><source media="(max-width: 640px)" srcset="images/hero-9x16.webp"><img src="images/hero-16x9.webp" alt="概念插畫：一邊是快速轉動的機械齒輪與光點，一邊是緩慢走在小路上的人，兩者之間隔著一道細細的刻度線。" width="1664" height="936" loading="eager" style="--ar-d:1664/936;--ar-m:936/1664" tabindex="0" role="button" aria-label="放大圖片：概念插畫：一邊是快速轉動的機械齒輪與光點，一邊是緩慢走在小路上的人，兩者之間隔著一道細細的刻度線。"></picture><figcaption>插圖（AI 生成）。</figcaption></figure>
+<section class="summary-card" aria-labelledby="sec-1">
+<h2 id="sec-1">三十秒版</h2>
+<ul><li><strong>密碼學是第一個例子</strong>：Altman 預期擅長數學的模型會在現行密碼系統裡找到嚴重缺陷，但他不知道有迫在眉睫的危機（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=108s" target="_blank" rel="noopener noreferrer">01:48</a>）。</li><li><strong>時間變怪了</strong>：他說活在奇點裡最奇怪的體驗是時間感（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=349s" target="_blank" rel="noopener noreferrer">05:49</a>），也說自己已無法對 2029 年做有把握的預測（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1850s" target="_blank" rel="noopener noreferrer">30:50</a>）。</li><li><strong>想要共同上限</strong>：OpenAI 開始公開 perplexity（衡量模型預測下一個字詞好壞的指標），並主張限制 AI 比人聰明多少；他說這不必是永久上限（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=409s" target="_blank" rel="noopener noreferrer">06:49</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=448s" target="_blank" rel="noopener noreferrer">07:28</a>）。</li><li><strong>數學是這一年的證據</strong>：他說自己對「電腦能證明什麼」的直覺錯了，並挑戰聽眾找出一位預期模型年底前就做到這些的專家（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1066s" target="_blank" rel="noopener noreferrer">17:46</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1101s" target="_blank" rel="noopener noreferrer">18:21</a>）。</li><li><strong>更像文藝復興</strong>：他說這會比較像文藝復興，而不是工業革命，至少如果一切順利（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1356s" target="_blank" rel="noopener noreferrer">22:36</a>）；並說 AI 會大幅通縮，生活品質上升（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1564s" target="_blank" rel="noopener noreferrer">26:04</a>）。</li><li><strong>agent 群</strong>：他認為大量 agent（能自己分步驟做事的 AI 程式）以低中心化方式協作，是一條新增的擴張軸線（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1942s" target="_blank" rel="noopener noreferrer">32:22</a>）。</li><li><strong>機器人還沒有 ChatGPT 時刻</strong>：要讓人看到、相信它是真的、能互動（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2440s" target="_blank" rel="noopener noreferrer">40:40</a>）。</li><li><strong>讀的時候要記得</strong>：Altman 是 OpenAI 執行長；節目由 a16z 製作，說明欄聲明 a16z 及關係企業可能持有所討論公司的投資。</li></ul>
+</section>
+<h2 id="sec-2">講者是誰，站在什麼位置</h2>
+<p>Sam Altman 是 OpenAI 執行長；Ben Horowitz 是創投公司 a16z 的共同創辦人；Erik Torenberg 是這個節目的主持人。影片說明欄寫著：a16z 及關係企業可能持有所討論公司的投資。所以 Altman 講的是公司負責人對自家政策的說法，Horowitz 與 Torenberg 的看法也都來自投資產業鏈上的人。</p>
+<p>影片前 1 分 15 秒是預告，多半取自後面的對談，另含取自他處的新聞與活動片段；開頭那句「We are on the eve of the singularity」，正片出處是 Altman 在 35:43 的話（見第六節）。本文引用的時間戳都指向正片。</p>
+<h2 id="sec-3">一、先從密碼學談起：數學進步，舊鎖不一定撐得住</h2>
+<p>Torenberg 開場就問：OpenAI 剛加入另外七家公司，呼籲更快轉向後量子密碼學（能抵抗量子電腦的加密方式）（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=78s" target="_blank" rel="noopener noreferrer">01:18</a>），為什麼是現在？</p>
+<p>Altman 的回答分三層：模型的數學能力進步得很快，他預期世界各地的許多模型都會變得擅長數學，也預期這類模型會在現行密碼系統裡找到嚴重缺陷（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=93s" target="_blank" rel="noopener noreferrer">01:33</a>）；但他不知道有迫在眉睫的危機，不需要全世界都跳窗（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=108s" target="_blank" rel="noopener noreferrer">01:48</a>）；從現在開始帶著急迫感做，是好事。他還主張，手上有先進數學模型的人，應該和政府合作，開發「更久也更穩固」的新加密方式（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=127s" target="_blank" rel="noopener noreferrer">02:07</a>）。</p>
+<p>Horowitz 追問怎麼讓大型實驗室有序地走到那一步。在這一點上，Altman 說密碼學比較特別，因為政府的利害關係太大：新演算法在哪裡做、怎麼驗證、誰在什麼時候看到什麼，是政府「正確地決定由他們來決定」的事（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=173s" target="_blank" rel="noopener noreferrer">02:53</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=218s" target="_blank" rel="noopener noreferrer">03:38</a>）。</p>
+<p>Horowitz 後來把它叫作「煤礦裡的金絲雀」：他說現行加密靠的是人類智力的極限，<strong>沒有人證明它們撐得住，只是還沒人想到怎麼破</strong>；若在新系統就位之前先把舊系統搞壞，就糟了（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=695s" target="_blank" rel="noopener noreferrer">11:35</a>）。</p>
+<h2 id="sec-4">二、時間變怪了：機器用機器的速度，人用人的速度</h2>
+<p>談完加密，Altman 把問題拉大：我們要怎麼活過奇點？他想談的是，就算一切順利，日常生活會變成什麼樣子（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=241s" target="_blank" rel="noopener noreferrer">04:01</a>）。他預期下一代模型的一個特徵，是只要給足算力與某種資料迴圈，就能發明過去不可能發明的東西：小的像新遊戲，中等的像設計新晶片、寫新的 kernel（底層運算程式），大的像太空電梯或奈米機器人；順序難預測，但趨勢在這個時間點看起來確定（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=269s" target="_blank" rel="noopener noreferrer">04:29</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=299s" target="_blank" rel="noopener noreferrer">04:59</a>）。</p>
+<p>Horowitz 把重點放在速度：以前靠人類智慧，至少能預期節奏；現在假設<strong>要把一千年的發明壓進一年左右，採用的過程要怎麼走</strong>，才不會「把自己炸成碎片」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=328s" target="_blank" rel="noopener noreferrer">05:28</a>）。Altman 說活在奇點裡最奇怪的體驗是時間變得很怪（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=349s" target="_blank" rel="noopener noreferrer">05:49</a>）；Horowitz 補充，歷史已經不是好嚮導，因為速度變了。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-time-zh-mobile.svg"><img src="images/fig-time-zh.svg" alt="示意圖：機器時間與人的時間兩條軸線並列，機器端由小事到大事，人的這端是採用、制度、理解。" width="1200" height="675" loading="lazy" style="--ar-d:1200/675;--ar-m:720/1280" tabindex="0" role="button" aria-label="放大圖片：示意圖：機器時間與人的時間兩條軸線並列，機器端由小事到大事，人的這端是採用、制度、理解。"></picture><figcaption>圖：依 Altman 與 Horowitz 的說法整理的「機器時間與人的時間」概念示意，不代表比例。</figcaption></figure>
+<p>後來 Altman 又談到預測的視野：他說感覺上，2000 年時可以準確預測 2020 年，2020 年時也還能預測 2025 年，現在他不覺得自己能對 2029 年做出很有把握的預測（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1850s" target="_blank" rel="noopener noreferrer">30:50</a>）。</p>
+<h2 id="sec-5">三、「天生的加速主義者」為什麼要談上限</h2>
+<p>這一節是整場對談的主軸。</p>
+<p>Altman 先說，OpenAI 開始公開自家模型的 perplexity，好讓人感覺到模型變聰明的速度（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=379s" target="_blank" rel="noopener noreferrer">06:19</a>）。接著是他的主張：<strong>社會會想要一個限制，約束模型比人聰明多少</strong>，這樣人才能理解發生了什麼、做出像樣的預測；無法完全理解的東西，也可能更難控制（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=409s" target="_blank" rel="noopener noreferrer">06:49</a>）。他補充這不必是永久上限，因為人類也會變聰明，可能靠機器解釋得更好、生物學發現或腦機介面；<strong>他看重的是人與 AI 之間的差距</strong>（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=448s" target="_blank" rel="noopener noreferrer">07:28</a>）。</p>
+<aside class="note"><p>重點：Altman 提出兩條對他最重要的原則：人要穩穩掌握未來；權力不要過度集中在單一模型、公司或個人（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=482s" target="_blank" rel="noopener noreferrer">08:02</a>）。</p></aside>
+<p>Altman 用「多元主義的精神」與「多家前沿公司、開源也是其中一部分」來描述後者，並說更重要的是誰取得算力和模型（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=501s" target="_blank" rel="noopener noreferrer">08:21</a>）。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-limits-zh-mobile.svg"><img src="images/fig-limits-zh.svg" alt="圖：Altman 說的兩條原則，與「共同上限」所處的位置。" width="1200" height="675" loading="lazy" style="--ar-d:1200/675;--ar-m:720/1280" tabindex="0" role="button" aria-label="放大圖片：圖：Altman 說的兩條原則，與「共同上限」所處的位置。"></picture><figcaption>圖：依 Altman 在對談中的說法整理，不代表 OpenAI 政策全文。</figcaption></figure>
+<p>Torenberg 提到 Dwarkesh 前一天發表的提案：要求實驗室在用模型做 RSI 之前，先讓公眾使用（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=540s" target="_blank" rel="noopener noreferrer">09:00</a>）。Altman 的回答是：「我不確定這個方法，但我同意目標」。他更在意的是「共同上限」，也就是整個產業同意要走多快、走多遠，比「大家先用過再拿去做自動化研究」更重要，但他對更好的點子保持開放（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=558s" target="_blank" rel="noopener noreferrer">09:18</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=622s" target="_blank" rel="noopener noreferrer">10:22</a>）。</p>
+<p>談到 OpenAI 自己的做法，Altman 說在公開 perplexity 之後，「本週稍早」發表了一份提案：以 perplexity 為依據的上限，並依安全疑慮與「人類與 AI 的智慧差距」來控管；他們正與其他實驗室討論，也在擬定更具體的方案，這不會是唯一有效的辦法，但他對達成協議「合理樂觀」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=871s" target="_blank" rel="noopener noreferrer">14:31</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=908s" target="_blank" rel="noopener noreferrer">15:08</a>）。</p>
+<p>Horowitz 在中間轉述了與 Demis（Hassabis）的對話：Demis 說 DeepMind 曾提出自我改進的想法，後來退開了，因為不走那條路也能得到很多好處。Horowitz 說這讓他有點意外，也讓他覺得在解決眼前問題之前就把智慧再推得更遠，越來越有點令人擔心；但難處是不能只有一家停下來，得連 OpenAI、Anthropic 和世界各地的實驗室一起（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=776s" target="_blank" rel="noopener noreferrer">12:56</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=843s" target="_blank" rel="noopener noreferrer">14:03</a>）。</p>
+<h2 id="sec-6">四、數學是這一年的證據</h2>
+<p>談到數學，Altman 的說法有個轉折：用最新的內部模型時，他感覺到「<strong>我們對這些模型能做什麼、不能做什麼的直覺，根本是錯的</strong>」；一年前他會說，沒有電腦能向你證明某件事「無法被任何計算破解」，現在他對這類問題抱持不可知（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1066s" target="_blank" rel="noopener noreferrer">17:46</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1081s" target="_blank" rel="noopener noreferrer">18:01</a>）。他接著挑戰聽眾：找一位 AI 或數學專家，說他預期模型在今年年底前做到這些（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1101s" target="_blank" rel="noopener noreferrer">18:21</a>）。照 Horowitz 的說法，他和數學教授聊過，他們原本都不這麼認為；Torenberg 接著說，教授們的說法是模型做不出突破、沒有創造力（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1108s" target="_blank" rel="noopener noreferrer">18:28</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1116s" target="_blank" rel="noopener noreferrer">18:36</a>）。</p>
+<p>Horowitz 說這是另一種智慧，因為「沒有人類會寫出 25 萬頁的證明」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1125s" target="_blank" rel="noopener noreferrer">18:45</a>）。Altman 接著說，看著機器「幾個小時左右就吐出一千萬行以上的 Lean（數學證明的形式化驗證語言）驗證」，會覺得這裡有個不同的東西（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1137s" target="_blank" rel="noopener noreferrer">18:57</a>）。這兩個數字都是口頭舉例，影片沒有指名成果（落差見第九節）。</p>
+<p>Horowitz 還說，人類的數學解法「必須優雅」，對機器來說優雅卻不是一件事；他公司裡的數學教授對應用數學特別興奮，因為既然理論被證明了，「可以拿來做什麼」變得更寬廣；他並說，重要的理論數學突破已經「幾十年」沒有出現了（他自己加了「某種程度上」的限定）（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1149s" target="_blank" rel="noopener noreferrer">19:09</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1161s" target="_blank" rel="noopener noreferrer">19:21</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1178s" target="_blank" rel="noopener noreferrer">19:38</a>）。他也提到，整個線上社會可能因此有風險，那就沒那麼有趣了（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1194s" target="_blank" rel="noopener noreferrer">19:54</a>）。</p>
+<h2 id="sec-7">五、新文藝復興，還是工業革命的重演</h2>
+<p>Torenberg 問：如果今年是數學突破的一年，明年會是生物、醫學與科學嗎？Altman 預期那裡也會有大進展，但需要實體資料迴圈會慢多少，他沒有強烈的直覺；他聽過專家對「AI 能比資料有限的人類多推進多少」給出差很大的預測，所以「走著看」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1213s" target="_blank" rel="noopener noreferrer">20:13</a>）。他覺得有希望的，是想做困難科學問題的新創公司：「以前他們不會想接這種案子，現在可以了」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1242s" target="_blank" rel="noopener noreferrer">20:42</a>）。</p>
+<p>Horowitz 最近讀了很多工業革命的資料，他說那是最好的類比：前工業時代的生活比一般想像粗糙，平均壽命 35 歲，不管多富有，你的家人大概都有一半會死；他提到 J.P. Morgan 的第一任妻子重病，醫生開的藥是黑啤酒，後來去世（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1287s" target="_blank" rel="noopener noreferrer">21:27</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1334s" target="_blank" rel="noopener noreferrer">22:14</a>）。他期待未來的人回頭看會說：「你們死於癌症？太荒謬了」，前提是大家都活得下來。</p>
+<p>Altman 建議 Horowitz 也讀讀文藝復興。</p>
+<aside class="note"><p>重點：Altman：「我認為這會比較像文藝復興，而不是工業革命，至少如果一切順利的話」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1356s" target="_blank" rel="noopener noreferrer">22:36</a>）</p></aside>
+<p>Horowitz 說，<strong>文藝復興是社會重組，不只是技術突破</strong>；Altman 補充，那是社會重組、大量科學進展、新舊想法的組合、許多領域同時出現的創造力爆發（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1367s" target="_blank" rel="noopener noreferrer">22:47</a>）。他說經歷工業革命的人覺得有趣、陌生又可怕，也很高興有了物質豐裕，但在工廠輪著瘋狂的班、做不用動腦的事，或許讓人覺得更不像人（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1414s" target="_blank" rel="noopener noreferrer">23:34</a>）。Horowitz 接話：這裡也會有一些這種轉變（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1423s" target="_blank" rel="noopener noreferrer">23:43</a>）。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-renaissance-9x16.webp"><img src="images/fig-renaissance-16x9.webp" alt="示意圖：左側是工廠流水線上整齊排列的人影，右側是廣場上各自做不同事的人群。" width="1664" height="936" loading="lazy" style="--ar-d:1664/936;--ar-m:936/1664" tabindex="0" role="button" aria-label="放大圖片：示意圖：左側是工廠流水線上整齊排列的人影，右側是廣場上各自做不同事的人群。"></picture><figcaption>插圖（AI 生成）：概念示意，不是史實場景。</figcaption></figure>
+<p>Horowitz 的看法是，工業革命讓人高度專業分工，現在有了 AI，「每個人什麼都能做，每個人都是文藝復興人」；但像他這個年紀的人要重新適應，「有點像離開農場去福特上班」。Altman 說農場、工廠和現代生活都不輕鬆，「我不覺得人生應該是輕鬆的」；他更在意的是人們希望事情變好、有更多選項空間、能在更高的層次貢獻（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1447s" target="_blank" rel="noopener noreferrer">24:07</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1470s" target="_blank" rel="noopener noreferrer">24:30</a>）。</p>
+<p>依 Altman 的說法，看人第一次用 AI 是他最大的樂趣之一：把從沒用過 AI 的孩子，或一位 85 歲長輩放在 ChatGPT 的語音模式前，「他們開始做出很驚人的事」，這會比任何先前的技術都更容易學、更容易創造價值（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1511s" target="_blank" rel="noopener noreferrer">25:11</a>）。</p>
+<p>他對經濟的粗略圖像是 AI「大幅通縮」：Horowitz 接著說社會會變得「富裕很多」，Altman 補成「感覺富裕很多」；GDP 也許會下降，但那可能是個很糟的指標，<strong>人的實質生活品質會大幅上升</strong>；二三十年後的人會「不相信我們過得多糟」，甚至覺得比被開黑啤酒更糟（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1564s" target="_blank" rel="noopener noreferrer">26:04</a>）。Torenberg 問，孩子們會覺得 2026 年的什麼最難相信？Altman 舉的是「你竟然會得感冒和流感」，還有每天單程通勤一個半小時、不是良性掙扎的苦工（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1610s" target="_blank" rel="noopener noreferrer">26:50</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1650s" target="_blank" rel="noopener noreferrer">27:30</a>）。他也說，談工作價值時容易忘記多數人其實不愛自己的工作（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1665s" target="_blank" rel="noopener noreferrer">27:45</a>）。</p>
+<p>被問到 AI 做得比人好之後，人會專精什麼，Altman 說他不想講得太具體，但有一點很確定：人們在乎別人，很多情境你要的是人而不是機器。他不認為世界想看 AI 網紅，也不認為 YouTuber 會被自己的 AI 版本取代（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1740s" target="_blank" rel="noopener noreferrer">29:00</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1769s" target="_blank" rel="noopener noreferrer">29:29</a>）。他同時希望人類除了陪伴與娛樂，還能創造實用價值（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1792s" target="_blank" rel="noopener noreferrer">29:52</a>）。</p>
+<h2 id="sec-8">六、agent 群、重度使用者，與「奇點前夕」</h2>
+<p>Torenberg 問起 agent 群：它是這次數學突破的主要原因之一，接下來呢？Altman 認為，很多 agent 組成大型團隊、以相當去中心化的方式協調來解同一個問題，是「<strong>一條基本、新增的擴張軸線</strong>」（也就是投入更多算力就能變強的新方向），還可能有一些不錯的對齊性質；現在可以把更多算力有成效地投入一個有價值的問題（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1942s" target="_blank" rel="noopener noreferrer">32:22</a>）。他想做一張圖：自 2020 年起，每一年「能有成效地花在單一問題上的最大算力（以美元計）」，那條線上升得「難以置信地快」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1966s" target="_blank" rel="noopener noreferrer">32:46</a>）。</p>
+<p>談到數學，他說：「你可以有一支一萬個 agent 的艦隊在協調運作，它們能做到一些你很難想像一萬個人能做到的事：沒有領導者來協調、沒有自我，毫不動感情地願意放棄一個想法去追更有希望的那個，沒有作者的自尊」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1988s" target="_blank" rel="noopener noreferrer">33:08</a>）。</p>
+<figure class="section-figure"><picture><source media="(max-width: 640px)" srcset="images/fig-swarm-zh-mobile.svg"><img src="images/fig-swarm-zh.svg" alt="示意圖：許多 agent 節點以低中心化方式協作，匯流向同一個有價值的問題。" width="1200" height="675" loading="lazy" style="--ar-d:1200/675;--ar-m:720/1280" tabindex="0" role="button" aria-label="放大圖片：示意圖：許多 agent 節點以低中心化方式協作，匯流向同一個有價值的問題。"></picture><figcaption>圖：「agent 群協作解同一個問題」的概念示意，節點數量不代表實際規模。</figcaption></figure>
+<p>Torenberg 接著說：有一小群重度使用者獲得極大的價值並花很多錢，但整體經濟還沒有擴散；他舉的是 Stripe 約花 1%、一般公司約 0.1%、實驗室則是兩位數且持續增加（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2035s" target="_blank" rel="noopener noreferrer">33:55</a>）。Altman 預期大家都會大幅增加：不太用的公司會多用很多，做科學前沿的公司會用得「瘋狂地多」。他覺得我們在「野心的規模」上還不夠有創意，所以還看不出用量會多集中；但他最興奮的是「一年做出一千年或一百年的科學」，那需要大量算力，所以大致仍會是少數人用得特別多的型態（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2072s" target="_blank" rel="noopener noreferrer">34:32</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2091s" target="_blank" rel="noopener noreferrer">34:51</a>）。</p>
+<p>市場的預測分歧很大，Torenberg 的描述是：華爾街彷彿認為泡沫要破，舊金山在談「RSI 前夕」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2120s" target="_blank" rel="noopener noreferrer">35:20</a>）。Altman 先說「你剛才說的每一種，我都能指出一些真實的成分」，接著說：「<strong>我認為舊金山那群人是對的，我們正處在奇點前夕</strong>」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2143s" target="_blank" rel="noopener noreferrer">35:43</a>）。他最難接受的，是同時對「超級智慧明年就到」有很強的預測、又能確切告訴他經濟會怎麼走的人（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2176s" target="_blank" rel="noopener noreferrer">36:16</a>）。</p>
+<p>Altman 另外提到，那些「三位創辦人加一大群 agent」的新創是研究未來公司型態的好對象；一年前最深信 AI 的新創都還沒到那一步，現在有些真的到了（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2191s" target="_blank" rel="noopener noreferrer">36:31</a>）。Horowitz 說，依他所見，「已經沒有長期了」。Altman 以前是投資人，他說如果現在還在投資，會對把資金鎖十年很不安，問 Horowitz 怎麼看；Horowitz 回答：現在熱門的領域可能很快消失，但創辦人似乎都意識到了，併購大增，SaaS 末日論（SaaSpocalypse）的緩衝期比外界以為的長（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2234s" target="_blank" rel="noopener noreferrer">37:14</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2266s" target="_blank" rel="noopener noreferrer">37:46</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2329s" target="_blank" rel="noopener noreferrer">38:49</a>）。</p>
+<h2 id="sec-9">七、機器人：還沒有它的 ChatGPT 時刻，以及「別發瘋」</h2>
+<p>機器人這一塊，Horowitz 說他們看過那麼多機器人模型，然後「Astra」突然在機器人能力上勝過其他人，是真正的意外；他說他們沒投多少機器人公司，做過 World Labs，後來賣給了 AMD，他稱那同樣令人震驚（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2373s" target="_blank" rel="noopener noreferrer">39:33</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2394s" target="_blank" rel="noopener noreferrer">39:54</a>）。Altman 回應：Astra 的機器人能力連他們自己也感到意外，下一個模型還會再有一次意外（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2383s" target="_blank" rel="noopener noreferrer">39:43</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2420s" target="_blank" rel="noopener noreferrer">40:20</a>）。</p>
+<p>那麼機器人的 ChatGPT 時刻會長怎樣？Altman 說，ChatGPT 之所以成功，是因為人可以真的和它互動，而且相信那是真的，不是排練過的腳本演示；機器人版本會是「<strong>給機器人一個任務，看它完成</strong>」，不一定要親臨現場，用直播也可以，但必須讓人感到驚人、互動、真實，因為大家已經對機器人跳舞麻痺了（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2440s" target="_blank" rel="noopener noreferrer">40:40</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2457s" target="_blank" rel="noopener noreferrer">40:57</a>）。</p>
+<p>Torenberg 提到他和 Altman 有同一位教練 Joe Hudson，問 Altman 自己和公司如何管理不確定性、不要恐慌。Altman 說：OpenAI 試著當「務實的中間派」，站在任何一個極端都容易發瘋或造成傷害，來回擺盪太大也難受（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2487s" target="_blank" rel="noopener noreferrer">41:27</a>）。他轉述一位最親近的人的忠告：成功的條件就是「<strong>不要發瘋</strong>」，而多數在 AI 公司工作的人似乎都會發瘋；他一開始笑，現在覺得這是比聽起來重要的建議（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2519s" target="_blank" rel="noopener noreferrer">41:59</a>）。他認為，好好說明「我們在做什麼、為什麼、在不同能力水準時打算怎麼調整」，而不是只喊「這是世界上最可怕的事，所以我們要做 X 或 Y 的極端措施」，本身就有幫助（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2552s" target="_blank" rel="noopener noreferrer">42:32</a>）。</p>
+<h2 id="sec-10">八、美國人為什麼不愛 AI</h2>
+<p>Torenberg 的問題是：美國在 AI 情緒上比中國和其他一些國家都低，原因是什麼、可以做什麼？Altman 說他看過一張圖，一個軸是國家財富，另一個軸是個人主義到集體主義的光譜：越富有、越個人主義，越不喜歡 AI；他說自己完全沒驗證過，但覺得有意思也可信，並強調「不是完美的相關」，可能只是人們隨手猜的（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2582s" target="_blank" rel="noopener noreferrer">43:02</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2600s" target="_blank" rel="noopener noreferrer">43:20</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2625s" target="_blank" rel="noopener noreferrer">43:45</a>）。</p>
+<p>他自己的解釋是：<strong>美國人覺得自己在 AI 面前有很多可能失去的，較貧窮國家的人則有更多可得</strong>（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2638s" target="_blank" rel="noopener noreferrer">43:58</a>）。Horowitz 插話：沒有自由也沒有財富的人，聽到 AI 大概是好事；Altman 接著說，即使是「我連最基本的醫療都負擔不起」，也會想「我接受」（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2650s" target="_blank" rel="noopener noreferrer">44:10</a>）。Horowitz 再舉墨西哥為例：他說墨西哥醫療支出占 GDP 2.5%、GDP 約為美國的四分之一、整體花費約為美國的四十分之一，所以「他們有我們認為等於沒有的全民健保」，現在正在做 AI 醫生，像是奇蹟（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2667s" target="_blank" rel="noopener noreferrer">44:27</a>）。</p>
+<p>Altman 另一個說法更尖銳：AI 產業的基本推銷詞，聽起來像「我們給你物質財富，換你的自由、能動性與書寫未來的能力」；美國人普遍已經相當富有，但很珍惜自由與自決。<strong>如果 AI 公司傳達的是「你可以當一隻快樂的寵物」，那對多數美國人聽起來很糟</strong>（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2695s" target="_blank" rel="noopener noreferrer">44:55</a>、<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2720s" target="_blank" rel="noopener noreferrer">45:20</a>）。Horowitz 說那是糟糕的訊息，而且是糟糕的方向；Altman 贊同（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2735s" target="_blank" rel="noopener noreferrer">45:35</a>）。Altman 希望人們看到的是這樣的世界：用上所有需要的 AI 去貢獻、創造價值，在正和的社會裡仍能用自己的工作把事情推向大方向（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2747s" target="_blank" rel="noopener noreferrer">45:47</a>）。</p>
+<h2 id="sec-11">九、引用前要知道的落差</h2>
+<p>下表只列「講者說的」與「官方資料」有實質差異的幾項，官方資料的取得日為 2026-12-07。</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col">講者說的</th><th scope="col">官方資料</th><th scope="col">本文處理</th></tr></thead><tbody><tr><td data-label="講者說的">Torenberg：OpenAI 與另外七家發聲明呼籲加速後量子遷移（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=78s" target="_blank" rel="noopener noreferrer">01:18</a>）</td><td data-label="官方資料">OpenAI 2026-12-02 頁面：聲明署名為 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle，共九家（<a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener noreferrer">官方頁</a>）</td><td data-label="本文處理">以官方頁為準；主持人口述少算一家</td></tr><tr><td data-label="講者說的">Altman：預期擅長數學的模型會找出現行密碼系統的嚴重缺陷（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=93s" target="_blank" rel="noopener noreferrer">01:33</a>）</td><td data-label="官方資料">Anthropic 2026-07-28 公開了 HAWK 簽章候選與縮減版 AES 的研究層級弱點，原文寫「neither of these results has a practical impact on today&#x27;s computer systems」（<a href="https://www.anthropic.com/news/discovering-cryptographic-weaknesses" target="_blank" rel="noopener noreferrer">Anthropic</a>）</td><td data-label="本文處理">這是 Altman 的預期；已公開的成果官方稱對現行系統無實務衝擊</td></tr><tr><td data-label="講者說的">Altman：OpenAI 提案以 perplexity 為依據的上限，並與「人類與 AI 的智慧差距」掛鉤（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=871s" target="_blank" rel="noopener noreferrer">14:31</a>）</td><td data-label="官方資料">OpenAI〈People must remain in control of the future〉（2026-11-30，Altman 與 Brockman 署名）寫「evolving limits on how smart superintelligence becomes relative to people」，perplexity 被稱為「our closest approximation of model IQ」；Pachocki〈Perplexity and Intelligence〉（2026-11-22）提議以 perplexity 等指標訂出「common limits」，在監控能力達到某個具體里程碑前不跨越（<a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">11-30 文</a>、<a href="https://openai.com/index/perplexity-and-intelligence/" target="_blank" rel="noopener noreferrer">11-22 文</a>）。兩頁都沒有「human-AI differential」這個詞</td><td data-label="本文處理">限制的對象是模型能力，perplexity 是衡量依據之一，不是「perplexity 數值的上限」；措辭是影片裡的說法</td></tr><tr><td data-label="講者說的">Torenberg：Dwarkesh 的提案要求先讓公眾使用（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=540s" target="_blank" rel="noopener noreferrer">09:00</a>）</td><td data-label="官方資料">Dwarkesh Patel 2026-12-02 文章：「No model can be used to build its successor until it has been publicly deployed to users for at least 90 days」（<a href="https://www.dwarkesh.com/no-internal-external-gap" target="_blank" rel="noopener noreferrer">原文</a>）</td><td data-label="本文處理">原提案是「公開部署至少 90 天後，才可用來建造後繼模型」，與主持人的概述方向相符</td></tr><tr><td data-label="講者說的">Horowitz：沒有人類會寫 25 萬頁的證明（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1125s" target="_blank" rel="noopener noreferrer">18:45</a>）；Altman：一千萬行以上的 Lean 驗證（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1137s" target="_blank" rel="noopener noreferrer">18:57</a>）</td><td data-label="官方資料">查不到 25 萬頁的出處。行數最接近的是 Anthropic 的費馬最後定理形式化：「it wrote 13 million lines of Lean」（2026-09-04，歷時 11 天，<a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem" target="_blank" rel="noopener noreferrer">原文</a>）；另有二手說法提到 Axiom Math 的 Stacks Project 形式化，未核實</td><td data-label="本文處理">兩人都沒指名成果；本文只寫他們說了什麼</td></tr><tr><td data-label="講者說的">Altman：一萬個 agent 協作（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1988s" target="_blank" rel="noopener noreferrer">33:08</a>）</td><td data-label="官方資料">最接近的官方說法：OpenAI 2026-09-08 Navier–Stokes 說明頁寫「the group that produced the Navier–Stokes resolution involved on the order of 10,000 concurrent agents」（<a href="https://openai.com/index/navier-stokes-solution/" target="_blank" rel="noopener noreferrer">官方頁</a>），頁面未見獨立專家驗證；Altman 當場沒有指名是哪個成果</td><td data-label="本文處理">規模是 OpenAI 自述</td></tr><tr><td data-label="講者說的">Altman：舊金山那群人說的「奇點前夕」是對的（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2143s" target="_blank" rel="noopener noreferrer">35:43</a>）</td><td data-label="官方資料">查不到 OpenAI 官方使用「eve of the singularity」；Altman 2025 年的文章〈The Gentle Singularity〉寫的是「We are past the event horizon; the takeoff has started」（<a href="https://blog.samaltman.com/the-gentle-singularity" target="_blank" rel="noopener noreferrer">Altman 部落格</a>）。Torenberg 轉述舊金山說的是「RSI 前夕」，Altman 回應時說 singularity</td><td data-label="本文處理">這是 Altman 的判斷，不是可驗證的事實</td></tr><tr><td data-label="講者說的">Horowitz：墨西哥醫療支出占 GDP 2.5%、整體約為美國四十分之一（<a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2667s" target="_blank" rel="noopener noreferrer">44:27</a>）</td><td data-label="官方資料">世界銀行：2023 年墨西哥衛生支出占 GDP 5.5%（美國 16.7%）；人均衛生支出墨西哥約 761 美元、美國約 13,473 美元，約 1/18（<a href="https://api.worldbank.org/v2/country/MEX/indicator/SH.XPD.CHEX.GD.ZS?format=json" target="_blank" rel="noopener noreferrer">世界銀行資料</a>）</td><td data-label="本文處理">方向成立，數字不採用</td></tr></tbody></table></div>
+<p>此外：Horowitz 轉述的 Demis（Hassabis）談話、Torenberg 說的 Stripe 約 1% 等花費比例（三個比例的分母也沒交代），都是口述，查不到公開的第一手出處；Torenberg 說的「美國在 AI 情緒上特別低」，公開調查的方向大致相符，但同樣偏低的國家不只美國（中國的確切數字未取得）；Altman 引的「財富×個人主義」散點圖，他自己說沒有驗證。Astra 一詞，影片裡沒講全名，依語境與 OpenAI 官方模型名推斷指 OpenAI 的 GPT-6 Astra。</p>
+<h2 id="sec-12">重點結論</h2>
+<p>核心主張仍是第三節那道約束 AI 比人聰明多少、由產業共同訂的上限，現階段正與其他實驗室討論；他說這不必是永久上限。</p>
+<p>他沒有說死的部分更值得留意：<strong>上限怎麼訂、具體提案長什麼樣，他說還在擬</strong>；他舉的數學證據是口頭舉例，沒有指名成果；對 agent 群、機器人與公眾情緒，他給的是方向與假設，不是已驗證的結論。讀他的話時，可以把它當成 <strong>OpenAI 執行長現在怎麼想</strong>，而不是現況報告。</p>
+<h2 id="sec-13">製作說明</h2>
+<p>本導讀由 AI 模型完成，不是人類分析，未經人工逐句校稿：Claude Sonnet 5.5 統籌、撰稿，Claude Sonnet subagent 查證與審稿，Gemini 4 Hydrogen（agy）聽音校對與翻譯，Codex 審稿與生成封面、文藝復興兩張概念圖，其餘三張示意圖為手寫 SVG。字幕為機器產生，已用 agy 聽音逐段校對說話者與專名，但沒有逐句對照原音；本文不引用畫面資訊。譯文頁與播放器的翻譯同樣由 AI 完成。數字與官方說法的差異集中於第九節。</p>
+<p>譯文頁與播放器：<a href="translation-zh.html">繁中譯文頁</a>、<a href="player.html">雙語播放器</a>。</p>
+<h2 id="sec-14">來源清單</h2>
+<ul class="sources"><li>影片：<a href="https://www.youtube.com/watch?v=oXqDllZfe5g" target="_blank" rel="noopener noreferrer">Sam Altman on What AI Could Make Possible Next（a16z，2026-12-06）</a></li><li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener noreferrer">OpenAI：Joint statement on transition to post-quantum cryptography（2026-12-02）</a></li><li><a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener noreferrer">OpenAI：People must remain in control of the future（2026-11-30）</a></li><li><a href="https://openai.com/index/perplexity-and-intelligence/" target="_blank" rel="noopener noreferrer">OpenAI：Perplexity and Intelligence（Jakub Pachocki，2026-11-22）</a></li><li><a href="https://www.dwarkesh.com/no-internal-external-gap" target="_blank" rel="noopener noreferrer">Dwarkesh Patel：Anthropic &amp; OpenAI should release their secret internal models（2026-12-02）</a></li><li><a href="https://www.anthropic.com/news/discovering-cryptographic-weaknesses" target="_blank" rel="noopener noreferrer">Anthropic：Discovering cryptographic weaknesses（2026-07-28）</a></li><li><a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem" target="_blank" rel="noopener noreferrer">Anthropic：Formalizing Fermat&#x27;s Last Theorem（2026-09-04）</a></li><li><a href="https://openai.com/index/navier-stokes-solution/" target="_blank" rel="noopener noreferrer">OpenAI：On the Navier–Stokes Millennium Prize Problem（2026-09-08）</a></li><li><a href="https://blog.samaltman.com/the-gentle-singularity" target="_blank" rel="noopener noreferrer">Sam Altman：The Gentle Singularity（2025）</a></li><li><a href="https://api.worldbank.org/v2/country/MEX/indicator/SH.XPD.CHEX.GD.ZS?format=json" target="_blank" rel="noopener noreferrer">世界銀行：衛生支出占 GDP（墨西哥）</a></li></ul>
+</article></main>
+<footer>
+<p>本頁為非官方導讀，原節目版權屬 a16z。本導讀由 AI 模型完成，不是人類分析，未經人工逐句校稿（見文末〈製作說明〉）。資料截至 2026-12-07。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>

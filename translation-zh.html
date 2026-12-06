@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f7b6c%27/%3E%3Cpath d=%27M12 46 26 30l8 8 18-22%27 stroke=%27white%27 stroke-width=%277%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<title>Sam Altman 與 a16z 對談（非官方繁中譯文）</title>
+<meta name="description" content="a16z × Sam Altman 對談全文繁中譯本；非官方翻譯。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="Sam Altman 與 a16z 對談（非官方繁中譯文）">
+<meta property="og:description" content="a16z × Sam Altman 對談全文繁中譯本；非官方翻譯。">
+<meta property="og:image" content="https://lushinshang.github.io/sam-altman-eve-of-singularity/images/og-hero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sam Altman 與 a16z 對談（非官方繁中譯文）">
+<meta name="twitter:description" content="a16z × Sam Altman 對談全文繁中譯本；非官方翻譯。">
+<meta name="twitter:image" content="https://lushinshang.github.io/sam-altman-eve-of-singularity/images/og-hero.jpg">
+<meta property="og:url" content="https://lushinshang.github.io/sam-altman-eve-of-singularity/translation-zh.html">
+<style>
+:root{
+  --bg:#f9f7f4; --surface:#fffdf9; --ink:#1a1a1a; --muted:#5f5b54; --line:#e4dfd6;
+  --accent:#0f7b6c; --accent-ink:#0b5c51; --note:#f0ebe1; --code:#ece6d8; --link:#1f5f99;
+  --card:#fff6e8; --card-line:#e8c99a; --shadow:0 6px 24px rgba(40,30,10,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1b1a18; --surface:#26241f; --ink:#ece8de; --muted:#aaa497; --line:#3a3730;
+    --accent:#4fc1ad; --accent-ink:#7fd6c6; --note:#2f2c25; --code:#33302a; --link:#8fbde8;
+    --card:#2d2820; --card-line:#5b4a30; --shadow:0 6px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#fff;padding:8px 14px;z-index:300}
+.skip:focus{left:8px;top:8px}
+nav.toc{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc ul{list-style:none;margin:0 auto;padding:0 16px;max-width:1120px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  white-space:nowrap;-webkit-overflow-scrolling:touch;min-height:52px;align-items:center}
+nav.toc ul::-webkit-scrollbar{display:none}
+nav.toc a{display:inline-block;padding:8px 12px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:14px;min-height:36px}
+nav.toc a:hover,nav.toc a:focus-visible{background:var(--note);color:var(--ink)}
+a{color:var(--link);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.page{max-width:1120px;margin:0 auto;padding:0 20px 80px}
+header.hero{padding:56px 0 8px;text-align:center}
+.eyebrow{margin:0 0 8px;color:var(--accent-ink);font-weight:700;letter-spacing:0;font-size:14px}
+h1{margin:0 auto 14px;max-width:820px;font-size:clamp(1.7rem,1.2rem + 2vw,2.6rem);line-height:1.3;text-wrap:balance}
+.byline{margin:0 0 6px;color:var(--muted);font-size:14px}
+.video-link{margin:0 0 28px;font-size:14px}
+figure{margin:32px 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:var(--ar-d,16/9);object-fit:contain;border-radius:12px;
+  box-shadow:var(--shadow);background:var(--surface);cursor:zoom-in}
+@media (max-width:640px){figure picture img{aspect-ratio:var(--ar-m,9/16)}}
+@media (max-width:640px){figure.hero-figure picture img{max-width:300px;margin:0 auto}}
+figure.hero-figure{max-width:720px;margin-left:auto;margin-right:auto}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+p.figcap{margin:-18px auto 1.4em;text-align:center;font-size:14px;color:var(--muted)}
+figcaption{margin:10px auto 0;max-width:720px;font-size:14px;line-height:1.55;color:var(--muted);text-align:center}
+article{max-width:720px;margin:0 auto}
+article figure.section-figure{margin-left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 32px))}
+h2{margin:56px 0 12px;font-size:1.55rem;line-height:1.4;scroll-margin-top:72px;text-wrap:balance;
+  border-left:5px solid var(--accent);padding-left:14px;margin-left:-19px}
+h3{margin:36px 0 8px;font-size:1.2rem;line-height:1.45}
+p{margin:0 0 1.1em}
+ul,ol{margin:0 0 1.2em;padding-left:1.4em}
+li{margin:.35em 0}
+strong{font-weight:700}
+code{background:var(--code);padding:.1em .4em;border-radius:5px;font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-word}
+section.summary-card{background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:6px 22px 10px;margin:24px 0 8px;box-shadow:var(--shadow)}
+section.summary-card h2{margin:14px 0 8px;font-size:1.2rem;border-left:0;padding-left:0;margin-left:0}
+section.summary-card p{margin:0 0 .8em;font-size:16.5px}
+ol.takeaways{padding-left:1.6em}
+ol.takeaways li{margin:.8em 0;padding-left:.2em}
+ol.takeaways li::marker{color:var(--accent-ink);font-weight:700}
+ul.sources li{overflow-wrap:anywhere}
+aside.note{background:var(--note);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin:0 0 1.6em;font-size:15px;color:var(--ink)}
+aside.note p,aside.note ul{margin:0 0 .6em}
+aside.note ul{padding-left:1.3em}
+figure.diagram{margin:28px 0}
+.mermaid-scroll{overflow-x:auto;max-width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;-webkit-overflow-scrolling:touch}
+.mermaid-scroll pre{margin:0;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre;color:var(--ink)}
+.mermaid-scroll svg{display:block;margin:0 auto;height:auto;max-width:100%}
+.table-scroll{overflow-x:auto;margin:0 0 1.6em;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.table-scroll table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.55}
+.table-scroll th,.table-scroll td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.table-scroll th{background:var(--note);font-weight:700}
+.table-scroll tr:last-child td{border-bottom:0}
+.table-scroll td.k{font-weight:600;white-space:nowrap}
+.table-scroll td.nw{white-space:nowrap}
+.table-scroll.wide{margin-left:50%;transform:translateX(-50%);width:min(1040px,calc(100vw - 32px))}
+@media (max-width:640px){.table-scroll.wide{margin-left:0;transform:none;width:auto}}
+@media (max-width:640px){
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{position:absolute;left:-9999px}
+  .table-scroll tr,.table-scroll td{display:block}
+  .table-scroll tr{padding:10px 12px;border-bottom:1px solid var(--line)}
+  .table-scroll tr:last-child{border-bottom:0}
+  .table-scroll td{padding:2px 0;border:0}
+  .table-scroll td.k{color:var(--accent-ink);white-space:normal}
+  .table-scroll td.nw{white-space:normal}
+  .table-scroll td::before{content:attr(data-label) "：";font-weight:700;color:var(--muted);font-size:13px}
+}
+
+p.lede{margin:0 auto 10px;max-width:760px;color:var(--muted);font-size:16px;line-height:1.65}
+footer{max-width:720px;margin:64px auto 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(20,18,14,.9);align-items:center;justify-content:center;padding:24px}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:96vw;max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 12px 48px rgba(0,0,0,.5);background:#fff}
+.lightbox button{position:absolute;top:14px;right:14px;min-width:44px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;
+  background:#fff;color:#222;font-size:15px;cursor:pointer}
+@media (max-width:760px){
+  h2{margin-left:0;border-left:0;padding-left:0;border-top:3px solid var(--accent);padding-top:10px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page{padding:0 16px 64px}
+  header.hero{padding-top:36px}
+  h2{font-size:1.35rem}
+  section.summary-card{padding:4px 16px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<nav class="toc" aria-label="章節導覽"><ul><li><a href="#sec-1" title="章節 1：開場預告（00:00）">1·00:00</a></li><li><a href="#sec-2" title="章節 2：為什麼 AI 逼著密碼學換新（01:15）">2·01:15</a></li><li><a href="#sec-3" title="章節 3：OpenAI 為何想替 AI 智慧設上限（05:13）">3·05:13</a></li><li><a href="#sec-4" title="章節 4：實驗室該不該放慢自我改進（09:00）">4·09:00</a></li><li><a href="#sec-5" title="章節 5：AI 在數學上的意外之年（17:45）">5·17:45</a></li><li><a href="#sec-6" title="章節 6：下一站：生物學與新文藝復興（20:04）">6·20:04</a></li><li><a href="#sec-7" title="章節 7：子孫會不敢相信我們忍受過什麼（26:43）">7·26:43</a></li><li><a href="#sec-8" title="章節 8：為什麼沒人看得到三年後（30:20）">8·30:20</a></li><li><a href="#sec-9" title="章節 9：agent 群與 AI 的最大用戶（32:02）">9·32:02</a></li><li><a href="#sec-10" title="章節 10：機器人，以及別發瘋（39:33）">10·39:33</a></li><li><a href="#sec-11" title="章節 11：美國人為何對 AI 悲觀（42:55）">11·42:55</a></li></ul></nav>
+<div class="page">
+<header class="hero">
+<p class="eyebrow">全文譯本（非官方）</p>
+<h1>Sam Altman 與 a16z 對談（非官方繁中譯文）</h1>
+<p class="byline">原節目：a16z，2026-12-06　譯本整理：2026-12-07</p>
+</header>
+<main id="main"><article>
+<aside class="note"><p>非官方翻譯，由 AI 模型翻譯與審校，未經人工校稿；英文來源為機器字幕。原節目版權屬 a16z，若有出入以原片為準。</p><p>本頁字幕由 AI 模型處理：翻譯 agy Gemini 4 Hydrogen (Medium)、逐章修詞 Claude Sonnet 5.5、聽音校對 agy Gemini 4 Hydrogen (High)；未經人工逐句校稿，仍可能有誤。</p></aside>
+<p>原影片：<a href="https://www.youtube.com/watch?v=oXqDllZfe5g" target="_blank" rel="noopener noreferrer">a16z，2026-12-06</a></p>
+<p>本機其他頁面：<a href="index.html">深度導讀</a>　<a href="player.html">雙語字幕播放器</a></p>
+<hr>
+<h2 id="sec-1">章節 1：開場預告（00:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=0s" target="_blank" rel="noopener noreferrer">00:00</a> 我們正處於奇點前夕。好了，各位。好戲登場了。Sam Altman。Sam Altman。Sam Altman。Sam Altman。Sam Altman 是當今科技界最具影響力的聲音之一。大約一年前，11 月 30 日，我們低調推出了 ChatGPT 作為研究預覽版。而那進展得相當順利。我們對於這些模型能做到什麼、做不到什麼的直覺，某種程度上就是錯的。我們要如何在各大實驗室給出不錯的新協定之前，阻止他們破解加密技術？</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=30s" target="_blank" rel="noopener noreferrer">00:30</a> 這正是政府理所當然決定由他們來做的那種決策。就像在 2000 年，你可以非常準確地預測 2020 年。而現在我不覺得自己能對 2029 年做出非常有把握的預測。那正是我們再次獲得資料中心容量的時候。對於能用這些模型做些什麼，我們在野心的規模上仍然不夠有創意。而在我們親眼看到那件事發生之前，很難知道它會不會呈現冪律分佈的形態。所有這些新技術都有好處也有壞處。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=61s" target="_blank" rel="noopener noreferrer">01:01</a> 我們該採取什麼樣的採用流程，才不會把自己炸得粉身碎骨？人類始終需要掌控未來，而且我們不希望意外或刻意將控制權交給 AI 的這個原則，我想這意味著某件事……Sam，歡迎回到我們的 Podcast。</p>
+<h2 id="sec-2">章節 2：為什麼 AI 逼著密碼學換新（01:15）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=77s" target="_blank" rel="noopener noreferrer">01:17</a> 謝謝。OpenAI 剛加入另外 7 家公司的行列，呼籲加快轉向後量子密碼學。為什麼選在現在？你們希望大家從這份聲明中帶走什麼訊息？除了恐慌然後跳出窗外之外，那原本就是我打算做的事。恐慌然後跳出窗外。顯然這些模型在數學方面的表現正非常迅速地變強，而且我預期這個趨勢會持續下去。我也預期全世界會有許多模型變得非常擅長數學。而且我預期非常擅長數學的模型，會在現行的密碼學系統中發現嚴重漏洞。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=108s" target="_blank" rel="noopener noreferrer">01:48</a> 我不知道有什麼迫在眉睫的立即危機。我不知道有什麼事嚴重到全世界都需要跳出窗外之類的。但我確實認為這將會是一次艱難的轉換。從現在就帶著急迫感開始行動是很棒的。我也認為擁有非常先進 AI 數學模型的人，應該用這些模型與 與政府合作開發新型態的加密技術，讓它能在更長的時間內維持更強的穩固性。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=140s" target="_blank" rel="noopener noreferrer">02:20</a> 那樣會很棒。那麼大概要怎麼做，才能讓所有大型實驗室都配合這麼做呢？因為這一直算是一個開放性問題，好，現在我們在談的是奇點已經來臨，而我們正步入一個自己並不熟悉的世界。但我們要如何有秩序地走到那一步？像是我們要如何在大型實驗室給出不錯的新協定與演算法之前，阻止他們破解加密技術？</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=173s" target="_blank" rel="noopener noreferrer">02:53</a> 是啊，加密技術算是一個比較特別的案例，純粹是因為政府在這方面有非常強烈的利害關係。他們涉入了很多事情。我們也許可以先談加密技術，然後再談更廣泛的層面。在加密技術方面，我認為政府對於這項工作在哪裡進行、如何進行，會有很強烈的意見。而且即使在開發新演算法時，讓它們具備抗攻擊能力的其中一個方式，就是你仍然需要找出</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=204s" target="_blank" rel="noopener noreferrer">03:24</a> 攻擊點在哪裡，而這些攻擊方式在很多層面上可能也適用於舊的演算法。但這將需要政府與企業之間達到全新程度的緊密合作關係，因為這件事發生的順序、如何推出，以及演算法如何驗證，還有誰在什麼時候能看到什麼，我認為這正是政府理所當然決定由他們來做的那種決策。所以密碼學是其中一個……這是如此重大的國家安全議題，我相信他們會主導這件事，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=235s" target="_blank" rel="noopener noreferrer">03:55</a> 而且他們某種程度上會制定計畫與交戰規則。但這指向了一個更廣泛的問題，也就是我們到底該如何度過奇點？沒錯。不是字面上那種「我們要如何阻止災難？」我的意思是，就算一切順利，我們的日常生活將會變成什麼樣子？既然 AI 現在能以如此驚人的速度進行科學發現，我們的體驗又會是什麼？顯然就連目前的模型也已經有能力做出全新的發現。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=269s" target="_blank" rel="noopener noreferrer">04:29</a> 下一代模型的其中一個決定性特徵，我認為將會是你可以搭配龐大的算力來使用這些模型，以及某種形式的資料迴圈，來發明或發現以前根本不可能發明或發現的事物。這些可以是小事。這可以是製作出驚人的新電玩遊戲，或是中等規模的事，像是設計新晶片或撰寫新的 kernel。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=299s" target="_blank" rel="noopener noreferrer">04:59</a> 然後這也可以是非常重大的事，也許是太空電梯或奈米機器人，或其他聽起來很科幻的東西，突然之間都變得可能了。而且順序也許會非常難以預測，但目前的趨勢似乎已經確定了。</p>
+<h2 id="sec-3">章節 3：OpenAI 為何想替 AI 智慧設上限（05:13）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=314s" target="_blank" rel="noopener noreferrer">05:14</a> 是啊，速度才是真正全新的地方，非常新，因為以前我們依賴人類智慧時，至少還能預期一個步調。而所有這些新技術都有好處也有壞處。但你怎麼看待「好吧，我們將把 1,000 年的發明壓縮進 1 年，或不管多久」這件事？我們該採取什麼樣的採用流程，才不會把自己炸得粉身碎骨？</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=346s" target="_blank" rel="noopener noreferrer">05:46</a> 在回答這個問題之前，你觸及了一件最近讓我非常有感的事，那就是到目前為止，經歷奇點最奇特的體驗部分，在於時間變得有多怪異。是的，非常怪異。到目前為止，我對這點的感受，遠超過我對這一切帶來的任何單一生活改變的感受。沒錯，因為歷史不再能作為指引。沒錯。以前發生過的任何事，其實都無法預示現在將會發生什麼。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=377s" target="_blank" rel="noopener noreferrer">06:17</a> 因為時間的速度截然不同了。至於我們怎麼做，首先，我們已經開始談論……我們開始分享我們模型的 perplexity（困惑度），好讓人們感受到這些模型變聰明的速度有多快。我認為這很有幫助，但它主要是在試圖預測……嗯，知道模型變得有多聰明是件好事。當模型變得比人類聰明得多時，就很難對它們將能做什麼保有強烈的直覺，以及這會有多快，是 1,000 年、100 年，還是其他尺度。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=408s" target="_blank" rel="noopener noreferrer">06:48</a> 是啊。而我們之所以開始談論我們可能——我認為我們會希望為社會設定一個模型相對於人類能有多聰明的限制，是因為 這樣我們才依然能理解正在發生的事，並對未來做出良好的預測。我們無法完全理解的事物，對我們來說可能也更難控制。我不認為這必須是一個永久的限制，因為我認為人類也會變聰明，可能是透過顯而易見的方式，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=439s" target="_blank" rel="noopener noreferrer">07:19</a> 機器能更好地向我們解釋事物，而我們在理解事物上表現驚人，或者我們會做出重大的生物學發現、神經介面之類的突破。所以我認為這不是一個固定的 對。永久上限，但這個落差似乎確實很重要。而在一個太空探測器不斷發射、天曉得還有什麼瘋狂事情發生的世界裡，這個 人類始終需要掌控未來，且我們不希望意外或刻意將控制權交給 AI 的原則，我認為將會意味著某種</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=471s" target="_blank" rel="noopener noreferrer">07:51</a> 隨著我們變聰明，對 AI 設定某種共同的限制。你是否把開源視為對這種潛在權力集中的制衡力量？關於開源的角色，有什麼看法嗎？是的，我會說真正重要的兩個原則，是人類牢牢掌握對未來的控制權，嗯哼。以及權力不會過度集中在單一模型、公司或個人手中。某種意義上，這兩者都是為了不讓權力變得過於失衡，無論是在人類與 AI 之間，或是在某一家公司裡的人之間。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=501s" target="_blank" rel="noopener noreferrer">08:21</a> 所以我認為你會希望保有多元主義的精神，以及社會在某種大致可理解的權力平衡下運作的魔力，還有由此帶來的所有美好事物都能延續下去。我認為這表現為存在多間前沿公司。我認為開源是其中的一部分。但我認為更重要的是，這將關乎誰能取得算力</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=531s" target="_blank" rel="noopener noreferrer">08:51</a> 與模型，以及我們如何達成共識，我們不會只讓單一實體、一個 AI 或一家公司來做所有的決定。</p>
+<h2 id="sec-4">章節 4：實驗室該不該放慢自我改進（09:00）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=540s" target="_blank" rel="noopener noreferrer">09:00</a> 嗯，我很好奇你對 Dwarkesh 昨天剛發布的提案有什麼看法，該提案要求各大實驗室在將模型用於遞迴自我改進（RSI）訓練之前，先向公眾釋出這些模型。而更廣泛來說，我只是很好奇從政策角度來看，你希望看到什麼樣的作法能幫助實現你剛才提出的那些目標。我不確定這個方法。我當然認同這個目標。我們之所以公布 perplexity 數值，是為了試著讓人們警覺到這裡正在發生什麼事。而且我認為更重要的是，那將會是每週、每個月接連出現的科學進展，這才會讓人們真正有感。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=578s" target="_blank" rel="noopener noreferrer">09:38</a> 至於 RSI 的危險性，讓人們使用這些模型、測試它們並看看它們有什麼能力確實會有幫助。但這……我天生就是個科技加速主義者。所以對我來說，採取這樣的立場並不容易，也就是說我們不希望它跑得越快越好，或者我們希望設定某個上限而且不要超越它。對我而言，這是一個令人遺憾的結論。但我更在乎的是人類能持續繁榮發展並掌控未來。我不知道你們怎麼想，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=612s" target="_blank" rel="noopener noreferrer">10:12</a> 但我對於「按下全面 RSI 的按鈕後，對人類不會出任何差錯」的信心區間並不算太高。因此我認為我們將會需要共同的限制，規範這件事被允許推進得多快、多遠。對我來說，這似乎比單純規定「在我們將模型用於自動化研究之前，每個人都可以先使用這些模型」來得更重要，不過對於更好的點子，我抱持開放態度。是啊，這很有意思。我最近一直在想這件事，因為我們天生也是加速主義者。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=646s" target="_blank" rel="noopener noreferrer">10:46</a> 但這次的時間問題不太一樣。如果你回頭想想，從火開始的每一項技術都有好處也有壞處。但因為時間站在我們這邊，我們每次都能減輕壞處並把好處發揮到極致。而現在我們沒有這個條件了。所以這真的是一個全新的世界。而 你會希望事情的推進速度比現在慢一點，或者至少比接下來即將發生的速度慢一點嗎？</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=680s" target="_blank" rel="noopener noreferrer">11:20</a> 嗯，我確實有點擔心它們推進的速度。尤其是因為，好比說就連加密技術這件事，我認為都有點像是 這方面的煤礦裡的金絲雀（警訊），因為只要給足時間，這件事其實沒什麼問題。像是讓我們換成更好的加密演算法。讓我們有能力應對量子運算。目前的加密技術是建立在人類智力的極限之上。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=710s" target="_blank" rel="noopener noreferrer">11:50</a> 所以我們其實並沒有證明這些演算法有效。我們只是還沒想出破解它們的方法而已。這差不多就是目前的最高技術水準。因此，換成真正數學上夠強、或是可證明夠強的東西會好得多。但如果我們先破壞了現行系統，卻沒有時間把新系統部署到位，那看起來就很糟。而我就在想是否還有很多這類的情況，是啊。我認為這個時間壓縮的問題，也就是機器可以按機器的時間運作，而人類仍然必須按人類的時間運作，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=745s" target="_blank" rel="noopener noreferrer">12:25</a> 沒錯。這之間的落差在許多層面上都讓人覺得很棘手。過去這幾十年來有過幾次，就那麼幾次，我曾來向你請教一些棘手的策略管理問題。如果我可以再請教一次。如果你是我，你會怎麼做決定？在說出「好，我們現在可以追求 RSI 了」之前，你會想看到什麼？我覺得這是個好問題。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=776s" target="_blank" rel="noopener noreferrer">12:56</a> 你知道的，我跟 Demis 聊過這件事，你認識他的，他說我們某種程度上 發明了那個點子，但後來我們退了一步，因為不需要走上那條路，就能獲得非常多很棒的成果，為什麼現在要走那條路？這讓我有點驚訝，因為你知道，他顯然一直是很大幅度的——某種程度上他是整個領域的加速主義者。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=808s" target="_blank" rel="noopener noreferrer">13:28</a> 但這確實讓我思考了一下，而他的論點是，你知道，就像你也說過的：首先我們先解決智慧，然後我們就能用智慧來解決其他所有問題，我覺得這是很棒的思考方式。在我們用現有的智慧解決眼前的這一組問題之前，就把智慧推向遙遠得多的地方 這對我來說確實越來越顯得有點令人擔憂。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=841s" target="_blank" rel="noopener noreferrer">14:01</a> 我只想這麼說。但挑戰在於你不能說停就停。對吧？我猜這必須是你們、Anthropic，還有世界各地所有的實驗室一起才行。那麼，你怎麼看這點？這就是棘手的地方。所以，我想是幾週前我們提出了這項提案。嗯，我們先分享了我們的 perplexity（困惑度）和各項指標，並談論為什麼這樣做很好。這週稍早，我們發布了一些內容，表示一個設有閘門控制的 perplexity 上限，你知道，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=879s" target="_blank" rel="noopener noreferrer">14:39</a> 是相對於安全疑慮，以及關於人類與 AI 差距這類問題的。你覺得合理嗎？我們現在正在和其他實驗室討論這件事。我們也在著手擬定更具體的提案。嗯哼。我覺得這件事，你知道，已經有很多被提出來討論的提案，而這不會是唯一有效的方法。我的意思是，人類水準的智慧也可能會發生許多其他意外，而且後果都非常嚴重，你知道，大家還需要在其他方面負起責任。對。但在我們現在討論的這整件事上，我相當樂觀地認為我們能夠達成共識。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=918s" target="_blank" rel="noopener noreferrer">15:18</a> 我想很多人都對你這裡說的事情有同感。對，我想那樣會很不錯。而且我也覺得，在這些討論中一直很困難的一點是 許多恐慌性的預測有點偏離了實際正在發生的情況。所以，一般大眾最擔心的是 AI 產生感知能力，以及 AI 擁有自主意志，但 AI 不需要有自己的意志，只要有某個人拿著這個超級智慧的工具，讓它去做一件非常愚蠢的事就夠了。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=950s" target="_blank" rel="noopener noreferrer">15:50</a> 沒錯。我覺得公眾討論大多過於科幻，而不夠貼近枯燥的現實。對，而那些枯燥的東西其實要真實得多。會造成真實的傷害，沒錯。對，而且現在就已經非常、非常嚴重了。嗯，那樣會——我的意思是，我想如果 我想只要我們能把那件事搞定，大家應該會覺得——我自己會覺得安心很多。對，我想也是。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=980s" target="_blank" rel="noopener noreferrer">16:20</a> 因為接著，你知道，要規劃路線圖的話，這也關乎事件發生的先後順序。就像是，好，我們正在研究什麼？我們研究的是——某種程度上密碼學就是一個非常絕妙的例子。我的意思是，在某方面它是個極端案例，但另一方面，如果 如果我們都同意先打造更安全的系統，然後再去研究怎麼破解東西，那會好得多。而且我想大概有很多像這樣的案例。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1011s" target="_blank" rel="noopener noreferrer">16:51</a> 我想確實有，但要讓某個東西真正安全，你也需要知道什麼會被攻破、什麼該避免。所以這兩者某種程度上確實是並行的。對，沒錯，你確實必須試著去破解各種東西，才知道它安不安全。不過 我的意思是，不是全部都要。比如說，你可能會說：「嘿，我們知道我們不想依賴這整類的想法，所以我們只會去尋找全新的東西，而且我們不用擔心去破解舊的那些，因為我們本來就不會再用它們了。」這兩者並不是完全重疊的。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1043s" target="_blank" rel="noopener noreferrer">17:23</a> 對，但這有點像是在問：超級智慧模型，你能—— 你能建構出一個可以證明無法被一般電腦或量子電腦破解的協定嗎？也許它做不到，但如果我們能先在這方面取得一些成果，那就真的太好了。</p>
+<h2 id="sec-5">章節 5：AI 在數學上的意外之年（17:45）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1066s" target="_blank" rel="noopener noreferrer">17:46</a> 對，我們在測試最新內部模型時的感受之一，就是我們對於這些模型能做什麼、不能做什麼的直覺，某種程度上就是錯的。所以我一年前會說，不，沒有任何電腦能向你證明一個東西無法被任何形式的運算破解。對。而現在對於這所有事情，我某種程度上都抱持不可知論的立場。對，對，對。因為誰想得到呢？我的意思是，就人類而言，密碼學已經相當堅固了。如果我們把數學當作今年或許進展最大領域的例子，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1096s" target="_blank" rel="noopener noreferrer">18:16</a> 對。已經有人開始說，喔，模型本來就應該做得到這個。但你去找任何一位 AI 或數學專家，隨便哪一邊都行，問問有誰曾認為模型在今年底前就能做到這種程度。沒有。對，我的意思是，跟數學教授聊過之後。他們絕對不認為這會發生，對。他們曾認為模型無法做出突破、沒有創造力。沒錯，對。嗯，這某種程度上是因為它是一種不同類型的智慧。就像沒有哪個人類會去寫一份 250,000 頁的證明，對吧？</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1131s" target="_blank" rel="noopener noreferrer">18:51</a> 沒錯。我 那永遠、永遠不可能發生。有很多這類的範疇，你知道，就像看著機器在幾個小時內之類的時間，就吐出超過 1,000 萬行的 Lean（形式化驗證）程式碼。沒錯。這就像是，喔，這裡出現的根本是另一種截然不同的東西。對，對。嗯，優雅——我的意思是，對我來說最震撼的一點是，人類的數學解法都必須很優雅。而對機器來說，根本沒有這回事。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1161s" target="_blank" rel="noopener noreferrer">19:21</a> 我們的數學團隊——你知道，我們這裡有幾位數學教授——對其中應用數學的部分感到非常興奮。因為，好，現在這些東西被證明出來了，「我們能拿它們來做什麼」的想像空間比過去大得多……你知道，某種程度上我們已經有好幾十年沒有出現過真正重要的理論數學突破了。所以整個領域又再次敞開了大門。所以我認為這一直是非常正面的發展。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1194s" target="_blank" rel="noopener noreferrer">19:54</a> 至於我們整個線上社會可能面臨風險這件事，就沒那麼好玩了。</p>
+<h2 id="sec-6">章節 6：下一站：生物學與新文藝復興（20:04）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1204s" target="_blank" rel="noopener noreferrer">20:04</a> 對。所以如果今年是數學突破之年，那你認為明年生物學、醫學、科學在這樣的世界裡會是什麼樣子？我預期那些領域會有很大的進展。至於當我們必須依賴實體資料迴圈時，速度會慢多少，我沒有很明確的直覺。我想我聽過這些領域的專家，對 AI 能比資料有限的人類多推進多少，給出截然不同的預測。所以我們就拭目以待吧。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1235s" target="_blank" rel="noopener noreferrer">20:35</a> 我覺得一個很有希望的現象是，當我觀察整體 AI 與新創公司的發展時，正在發生的事情非常驚人，但特別是那些試圖挑戰高難度、需要科學突破的新創公司，以前他們根本從來不會接這類題目，現在卻做得到了。他們對於把這些相同的技術應用到大多數科學領域，似乎都相當樂觀。對，我的意思是，那將會非常不可思議。誰知道有什麼是可能的呢？也許時光旅行都有可能。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1267s" target="_blank" rel="noopener noreferrer">21:07</a> 最近 OpenAI 有位同仁說，我想我們將會發現，大多數沒有被物理定律禁止的事情都是可能的，而且物理定律允許的範圍可能比我們想像的還要寬廣得多，所以可能有非常多事情都能實現。對，哇。我的意思是，這真的極度令人興奮。我最近一直在讀很多關於工業革命的書 因為就人類接下來會發生什麼事而言，這算是最貼切的類比，而且</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1299s" target="_blank" rel="noopener noreferrer">21:39</a> 而且你知道，他們當時遇到的政治問題跟我們現在一樣，幾乎一模一樣。但其中一件非常有趣的事是，他們在工業革命前那段時期的生活方式，其實比我認為我們一般給它的評價要艱困得多。首先，你知道我們都知道，喔對，當時平均壽命大概是 35 歲之類的，但那代表什麼意思？那代表每個人，不管你多有錢或多成功，你的家人大概有一半會死去。然後，你知道，我讀到關於 JP Morgan 第一任妻子的故事，她病得非常、非常重，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1334s" target="_blank" rel="noopener noreferrer">22:14</a> 結果醫生開給她的處方是喝黑啤酒，然後她就過世了，感覺就像：「嗯，這就是當時艱苦的生活。」我們現在的處境已經好太多了，而且我覺得人們回頭看我們時會說，前提是我們都能活下來的話：「你們當時還會死於癌症喔？」「太荒謬了吧。」「太瘋狂了。」首先，我建議你也讀一些關於文藝復興的內容。我覺得這波變革感受起來會更像文藝復興，而不是工業革命。嗯，多說一點這部分的想法。至少如果一切順利的話。嗯，我覺得工業革命是</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1367s" target="_blank" rel="noopener noreferrer">22:47</a> 文藝復興難道不是更偏向社會的重新組織，而不僅是技術突破嗎？當時有很多科學發展——我的意思是，它確實是社會的重組，有大量的科學進步、很多新知識，人們以全新的方式把舊想法和新點子結合起來，許多領域同時在各個新方向上爆發創造力。對。還有像是人們覺得自己能做到什麼，以及到了那個時代末期我們理解了多少事物，還有世界改變了多少，但它的方向非常像是</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1403s" target="_blank" rel="noopener noreferrer">23:23</a> 我想很多經歷過工業革命的人會覺得它既有趣、奇特，又令人恐懼；而且非常開心能擁有你剛才提到的物質豐裕和生活品質的提升。對。但也許他們的日常生活，像是在工廠裡輪著瘋狂的班表、做著不需要動腦的工作，反而讓他們覺得自己更不像人，而不是更有人性。但我們這裡也將會經歷一部分那樣的轉變。我的意思是，所以我非常同意你說的，我們現在變得太過專業分工了。工業革命讓我們高度專業化。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1433s" target="_blank" rel="noopener noreferrer">23:53</a> 而現在有了 AI，每個人都可以做任何事。所以每個人都成了文藝復興式的全才。這點非常棒。但像是，比方說我這個年紀的人，要重新適應那種新事物，我覺得會有點像離開農場去 Ford 上班一樣。嗯 倒不是說農活很輕鬆。像是每週工作 7 天、每天 12 小時。我正想針對這點補充一下。我不認為在農場工作很容易。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1464s" target="_blank" rel="noopener noreferrer">24:24</a> 我也不認為在工廠工作很容易。我不認為現代生活很容易。我不認為人生本來就是輕鬆的。我不覺得——大多數人如果生活太輕鬆，我並不認為他們會特別快樂。對，對，這倒是真的。但我確實認為人們希望生活變得更好，擁有更多選擇空間，並且能夠，你知道，在越來越高的層次上做出貢獻。而且是的，我認為重新培訓人員向來都很困難。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1495s" target="_blank" rel="noopener noreferrer">24:55</a> 我也覺得這項技術與其他事物不同的一點是——對我而言，看著人們第一次使用 AI 的一大樂趣，就是每個人都能上手。每個人都可以，你知道，你把一個從來沒用過 AI 的小孩 或是一位從來沒用過 AI 的 85 歲長者，放在 ChatGPT 前面、打開語音模式，他們就會開始做出相當驚人的事情。所以 對。我覺得很多人真的很快就用它做出驚人的成果 而且這會讓人感覺——人們會覺得它學起來更容易使用，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1533s" target="_blank" rel="noopener noreferrer">25:33</a> 也比以往任何技術都更容易從中獲得價值並創造價值。是的。現在就已經是了。對。不，看到有這麼多人能用程式碼創造東西，真的很驚人。我的意思是，那種事情真的讓我感到震驚。像是那些我認識的人，在過去的世界裡絕對不可能打造出應用程式或做這類事的人，現在都在做了，而且對此非常興奮。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1564s" target="_blank" rel="noopener noreferrer">26:04</a> 對，我大概的看法是，AI 是大規模通縮的（讓東西變便宜）。所以社會將會變得更 富裕得多。富裕得多。是的。GDP 可能會下降。GDP 可能是個很糟的指標，但人們實際的生活品質將會大幅提升。就算在 20 或 30 年後，更不用說 200 或 300 年後，人們回頭看時，會無法相信我們以前過得有多慘。在他們看來，那會比醫生開黑啤酒當處方還糟糕得多。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1596s" target="_blank" rel="noopener noreferrer">26:36</a> 沒錯。他們會想，哇，你們竟然那樣，我們真不敢相信你們以前是這樣過日子的。那簡直太可怕了。我也希望真是如此。這就像</p>
+<h2 id="sec-7">章節 7：子孫會不敢相信我們忍受過什麼（26:43）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1604s" target="_blank" rel="noopener noreferrer">26:44</a> 你多說一點，你覺得你的孩子在未來會最難相信我們在 2026 年竟然把什麼事當成理所當然？我是說，這會從一些小事開始，像是你們竟然真的會得感冒和流感。像是有些時候你只是因為出門了 你把自己鎖在家裡。對。像是你們去參加一個派對，然後接下來的 5 天就整個人難受得要命。而且這還會對你們的身體造成一大堆傷害。那種事到時候會讓人覺得難以想像。我認為那些事將會成為過去。再也不會有那種事了。再到像是你們花了一大段人生去做那些你們覺得沒有成就感的事，而且你們就只是不得不做</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1639s" target="_blank" rel="noopener noreferrer">27:19</a> 你們不得不去做這些你們不想做的事，而且那並不是什麼好的磨練。那只是愚蠢的苦差事，像是有人每天通勤 每天單程就要一個半小時，那大概不是什麼好的磨練，未來的人會覺得我們做這種事很瘋狂。然後還會有另一整類的事情，也就是我真的相信人們渴望創造和貢獻。但我也覺得，當我們談論工作的價值時，很容易忘記其實大多數人並不熱愛自己的工作。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1672s" target="_blank" rel="noopener noreferrer">27:52</a> 沒錯。大概是大多數人。不過我會說，這點必須和你前面說的另一件事互相平衡，也就是即使你不喜歡你的工作，有工作還是比沒工作好。這點我完全同意。但如果每個人都有一份他們真正喜歡的工作—— 對。我真的相信這一點。即使你討厭你的工作，你可能還是某種程度上 是的，對。我的意思是這 但如果每個人都能喜歡自己的工作，並真正覺得自己正在發揮潛能並為社會做出貢獻，那會更好。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1706s" target="_blank" rel="noopener noreferrer">28:26</a> 喔對，那會太棒了。順帶一提，光是能讓人們被配對到他們擅長且能做出貢獻的事情上，就會是一大福音。同樣地，如果 AI 最終能在更多事情上做得比人類更好，特別是在白領工作上，你認為人們會花更多時間專精在什麼領域，或是在哪些方面展現獨特性，來讓自己獲得意義？我相信在這裡不該過度設限，而那種瘋狂的創造力與活力將會讓我們大開眼界。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1739s" target="_blank" rel="noopener noreferrer">28:59</a> 沒錯。一般來說我會說，我非常有信心人們真的很在乎其他人 也很重視其他人，因此在很多情況下，你真的會希望是由人而不是機器來為你做某件事。有很多情況下，你重視的是這個人投入其中的品味和判斷力。有很多情況下，你重視的是投入其中的獨特性或特別之處。例如我不認為世界會想看 AI 網紅，我也不認為 YouTuber 會被自己的 AI 版本搶走飯碗。但是</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1777s" target="_blank" rel="noopener noreferrer">29:37</a> 扮演機器人 完全沒興趣。一點都沒有。對。但如果人類唯一剩下的工作是那種 我們只在乎由真人來提供照護、陪伴或娛樂這類的事情，那對我來說會很難過。我真的希望，這也算是一個疑問，但我真的希望人類在某種形式上仍然具有創造實用價值的空間。而且我覺得這真的很難想像，就像你想想看，假設我是 1880 年的農夫，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1807s" target="_blank" rel="noopener noreferrer">30:07</a> 我這輩子從來沒有離家超過 20 英里，我要怎麼去想像當一個夜店老闆是什麼樣子？你知道的，那簡直是荒謬地屬於另一個世界。</p>
+<h2 id="sec-8">章節 8：為什麼沒人看得到三年後（30:20）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1820s" target="_blank" rel="noopener noreferrer">30:20</a> 除了時間壓縮之外，這段時期對我來說最詭異的第二件事，而且兩者高度相關，就是 看到未來某個時間點之後的能力，已經大幅縮短了。你知道的，就像 對。你連 三年後都看不到。沒錯。他寫道。你知道，感覺在 當未來學家真慘。感覺在 2000 年時，你可以非常準確地預測 2020 年。感覺在 2020 年時，你還是可以相當準確地預測 2025 年。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1850s" target="_blank" rel="noopener noreferrer">30:50</a> 而現在，我並不覺得我能對 2029 年做出非常有把握的預測。是啊。那時候我們才有辦法再次取得資料中心容量。真有意思。我認為這情況會好轉的。我認為世界已經建了很多，我覺得資料中心容量這個問題會有所緩解。希望如此。即便如此，期中選舉之後，不管是在這裡還是在其他地方，這個問題終究會解決的。我想是這樣沒錯。我這輩子在很多事情上都看走眼過，但我認為會的。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1882s" target="_blank" rel="noopener noreferrer">31:22</a> 對。有沒有哪一個瞬間讓你超級意識到遞迴自我改進（RSI）的到來，或是 一個轉折點讓你變得更認同關於發展步調的討論，還是那只是漸進式的？我們將近 11 年前創辦了這間公司。早在那時候，這就是我們一直在談論的事。所以我們其實已經花了很長的時間來思考這件事。但親身感受到它，看著它就擺在眼前，而不是一個理論上的東西，依然讓人覺得非常奇特。是啊。我們已經來到這裡了。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1915s" target="_blank" rel="noopener noreferrer">31:55</a> 它就在我們眼前。這真的是非常了不起的事。</p>
+<h2 id="sec-9">章節 9：agent 群與 AI 的最大用戶（32:02）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1922s" target="_blank" rel="noopener noreferrer">32:02</a> 來談談 agent 群吧。當然，這也是許多數學突破的主要原因之一。對於我們在 agent 群方面所發現的事情，你覺得最有趣的是什麼？你認為接下來會怎麼發展？你認為我們會看到與此相關的可預測縮放定律嗎？這種讓大型 agent 團隊一起處理同一個問題 並以相當去中心化的方式協調合作的想法，我認為這是縮放定律的一個全新且根本的額外維度。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1953s" target="_blank" rel="noopener noreferrer">32:33</a> 而且它有許多有趣的特質。也許它還具備許多良好的對齊特質。但從根本上來說，我們現在能把多得多的算力投入到一個有價值的問題上，而且能有效地執行。事實上，我一直很想畫一張圖表，統計自 2020 年以來的每一年，我們在任何單一問題上能夠有效花費的最高算力金額是多少。這個數字上升得快到令人難以置信，我們能解決困難得多的問題，但我們現在也能把這麼多算力投入到單一問題上。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1986s" target="_blank" rel="noopener noreferrer">33:06</a> 所以在數學領域看到這種成果真的太驚人了。你可以有一支由 10,000 個 agent 組成的艦隊協調合作，而且它們能做到你難以想像 10,000 個人在沒有領導者的情況下協調完成的事，沒有自負心作祟，完全冷靜客觀地願意放棄一個想法去追求更有希望的方向，或是接手另一個想法，沒有對自己作品的自尊心作祟，就只是想把問題解決。是啊。在少數超級使用者的比例上，似乎存在著非常強烈的冪律分佈。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2021s" target="_blank" rel="noopener noreferrer">33:41</a> 我們看到一些類似的公司從中獲得極高的價值並投入大量資金，而看起來，ChatGPT 的使用者有十億名之多，等等，但它仍然還沒真正擴散滲透到整個企業界和經濟體中。我想 Stripe 大概花了 1%，我想一般企業大概花 0.1%，而各個實驗室花到兩位數，而且在 token 上的花費還在增加。你預期這種冪律分佈會持續下去嗎？也就是商業模式很大一部分將由這類獲得極大賦能的開發者所驅動？</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2055s" target="_blank" rel="noopener noreferrer">34:15</a> 還是你預期它會變得更加擴散普及 我的意思是，我預期所有人的使用量都會大幅增加。所以原本用得不多的公司，之後會用得多得多。而那些將它用於科學發現前沿的公司，使用量將會瘋狂暴增。我總覺得我們對於能用這些模型做什麼，在野心的規模上仍然不夠有創意。在我們看到那件事發生之前，很難知道它是否會呈現冪律分佈的形狀。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2091s" target="_blank" rel="noopener noreferrer">34:51</a> 但我最興奮的事情之一，就是在一年內達成 1000 年或 100 年的科學進展。我認為那將會需要極其龐大的算力。所以從這個意義上來說，它大概還是會維持類似冪律分佈的狀態。回到你剛才討論現在有多難預測這件事，預測的變異數如此之大，華爾街現在定價的方式就好像是 泡沫破滅了一樣。對，好像一切都結束了。就像是寫程式（coding）的報酬已經在遞減之類的。而在舊金山，我們談論的是 RSI 前夕，然後有些人說，嘿，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2125s" target="_blank" rel="noopener noreferrer">35:25</a> 各大實驗室將會商品化，而且他們不可能永遠為這些訓練燒錢。市場最終會達到平衡。而另一些人則說，各大實驗室將會是最後碩果僅存的公司，其他一切都會消失。所以這些預測的變異數實在太極端了。我的意思是，我覺得你剛才說的每一種論點裡，我都能指出一些真實的成分。我認為 SF 圈是對的，我們正處於奇點前夕。沒錯。關於這一點有很多話可以說，但其中一個顯而易見的事實是，現在很難繼續用傳統的方式來為事物定價。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2164s" target="_blank" rel="noopener noreferrer">36:04</a> 例如，也許現有的晶片會變得更有價值，又或者它們會變得更沒價值，因為超級智慧發明了更好的算力基底。但我覺得最讓我難以理解的，是那些一方面非常篤定地預測超級智慧明年就會到來，另一方面卻又能確切告訴我經濟接下來會發生什麼事的人。是啊。這聽起來就覺得很難成立。這些作為 AI 超級使用者的新創公司，你知道的，三個創辦人加上一支龐大的 agent 艦隊。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2202s" target="_blank" rel="noopener noreferrer">36:42</a> 我認為透過研究它們，可以發現一些關於未來經濟形態非常有趣的線索。就在一年前，連最深信 AI 的新創公司都還沒完全做到那樣，而現在其中一些真的做到了。所以我認為我們可以從它們身上更了解未來的公司形態可能會是什麼樣子，但我覺得這些說法裡全都有一部分的真實性。對，沒錯，未來確實會如此，而且這裡面也存在著短期與稍微長期一點的差異。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2234s" target="_blank" rel="noopener noreferrer">37:14</a> 據我所知，現在已經沒有所謂的長期了，就像 在工業革命時期發生過這些巨大的恐慌性蕭條，原因基本上是一樣的，債務供給枯竭，然後所有的鐵路公司都破產了，諸如此類的事情都發生過。但那完全沒有改變長期的趨勢。我有一個關於短期對比長期的問題想問你。身為一名投資人，我以前總是說我想盡可能長期持有股票。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2266s" target="_blank" rel="noopener noreferrer">37:46</a> 我非常喜歡流動性溢酬（缺乏流動性的溢酬）。我認為那對我是有利的。我覺得那樣很棒。但現在如果我還在做投資，我會覺得把資金鎖住 10 年讓我非常不自在，因為我再也無法做出這種長期預測了。所以你對這件事有什麼看法？對，所以沒錯，我覺得這個描述很貼切。所以挑戰在於，那些今天非常有趣</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2299s" target="_blank" rel="noopener noreferrer">38:19</a> 且創造了大量客戶與現金的領域，確實讓人感覺可能相當快就消失。不過，我想說到目前為止發生的情況是，創業者似乎會意識到自己是不是屬於那類公司，而且 有點像是促成了，現在併購大幅 增加，而且他們能夠完成合併，把自己整併進一個能幫他們全面佈局的實體。而這一直以來的動態就是這樣。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2329s" target="_blank" rel="noopener noreferrer">38:49</a> 我的意思是，就算它正在消失，就像所謂的 SaaS 末日論那樣，其實緩衝跑道還是比大家以為的稍微長一點。所以我覺得整體而言，這幾年的投資報酬、退場機制以及所有的一切都表現得比較好。誰知道這種情況會不會持續，但確實很不一樣。你抓對方向了。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2360s" target="_blank" rel="noopener noreferrer">39:20</a> 以前總是說，千萬別賣。如果你手上有好東西，千萬不要賣掉。對，不不不不，世界不會變那麼快，如果你在市場上領先，是不會被淘汰的。你一定會一直在那裡。</p>
+<h2 id="sec-10">章節 10：機器人，以及別發瘋（39:33）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2373s" target="_blank" rel="noopener noreferrer">39:33</a> 但現在呢，就好比說，你知道我們看過多少機器人模型嗎？然後突然之間 Astra 出現了，喔，Astra 在機器人領域表現得比那些團隊都還好。那真的讓我們很驚訝。哇塞。對啊。對，我的意思是，那真的讓我們停下來好好思考。雖然我們以前沒投過很多這類公司。我們有投過 World Labs，後來它賣給了 AMD。但那真的很震撼。我們來聊聊這件事吧。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2404s" target="_blank" rel="noopener noreferrer">40:04</a> 你覺得，你有沒有想過機器人領域的 ChatGPT 時刻會是什麼樣子？我們是不是越來越接近了？關於機器人領域，你能談些什麼？你看，Astra 的機器人能力確實是個驚喜。下一個模型也將會是另一個驚喜。大家看過機器人做出各種瘋狂的動作，像是 Boston Dynamics 那些令人驚豔的影片。所以當初讓 ChatGPT 時刻得以成真的原因之一，就是人們可以真正與它互動，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2434s" target="_blank" rel="noopener noreferrer">40:34</a> 並且相信它是真實的，而不是某種造假或經過精心嚴密編排的展示。我覺得讓人感覺像 ChatGPT 那樣的機器人展示，會是你可以用某種方式交辦任務給機器人，然後親眼看著它完成。這不一定要在現場發生。也許可以透過網路直播來進行，但我認為它必須讓人感覺震撼、具互動性而且真實，對。因為我們對機器人跳舞之類的東西已經有點麻木了。沒錯。對。說到在心理層面上調適這一切，考量到它的不可預測性，以及</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2468s" target="_blank" rel="noopener noreferrer">41:08</a> 人們會試圖散播的這種恐慌，而且看起來只會越來越嚴重。我們都曾跟同一位教練 Joe Hudson 合作過。對你自己或對你的公司來說，你是怎麼思考的？當然 Ben 還為此寫了一本書，《The Hard Thing About Hard Things》，總之就是如何在面對不確定性時調適心理、不陷入恐慌。其中一點是，我們盡量保持理性務實的中間立場。我覺得在這個議題上，如果你站在任何一個極端，都很容易發瘋，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2498s" target="_blank" rel="noopener noreferrer">41:38</a> 對。或者造成一些傷害。還有，如果你在兩端之間擺盪得太劇烈，我覺得那也很難撐下去。我最親近的人之一曾經跟我說，嘿，你現在做得很順利。我觀察過很多在 AI 公司工作的人。你要成功唯一需要做的，就是別發瘋。而大多數從事 AI 工作的人似乎都會發瘋。對。所以只要別做那件事就好。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2529s" target="_blank" rel="noopener noreferrer">42:09</a> 我當時聽了還有點笑出來。但現在看了更多 AI 公司和整個產業之後，我覺得這其實是個比表面上看起來更重要的忠告。沒錯。這做起來並不容易，因為壓力真的非常大。要說怎麼讓大家保持理智不發瘋？嗯，我覺得就連我們談論自己在做什麼、為什麼這麼做，以及在不同能力水準下我們計畫如何調整的方式，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2561s" target="_blank" rel="noopener noreferrer">42:41</a> 而不是只說，這會成為 世界上最可怕的事，所以我們非得做 X 或做 Y，或採取某種極端手段不可。我覺得光是這點就很有幫助了。</p>
+<h2 id="sec-11">章節 11：美國人為何對 AI 悲觀（42:55）</h2>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2575s" target="_blank" rel="noopener noreferrer">42:55</a> 接著還有這個問題的宏觀版本，也就是對 AI 的社會觀感，這是我們大家私下一起討論過的事。相較於中國和其他國家，美國對 AI 的觀感特別低落。很好奇你對原因的看法，更重要的是，我們能做些什麼來改善這個情況？我看過一張圖表。我完全沒有查證它是不是真的，但它基本上是一個軸代表國家的富裕程度，</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2607s" target="_blank" rel="noopener noreferrer">43:27</a> 另一個軸則是該國在個人主義與集體主義光譜上的位置。當你把各個國家排在一起看，越富裕、越個人主義的國家，就越不喜歡 AI。我覺得這點很有趣，對。而且蠻可信的。這是個完全準確的規律嗎？因為我有時覺得美國是個很奇特的例外。那並不是完美的相關性。而且再說一次，那也可能是那種大家隨手把 對。自己的猜測填上去的圖表。沒錯。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2638s" target="_blank" rel="noopener noreferrer">43:58</a> 現在確實如此。但我認為美國人覺得自己會因為 AI 而失去很多東西。相較於可能比較貧窮的國家的人民能從中獲得多得多的好處，美國有很多人覺得自己有東西會失去。他們就會覺得，如果你既沒有自由又沒有財富，那 AI 聽起來大概很不錯。對。就算你只是想著，嘿，我完全負擔不起任何醫療照護，對。那我也願意接受。那聽起來很棒，我覺得有很多 順帶一提，這就是世界上大多數國家的寫照。我們跟墨西哥合作過很多次，他們在醫療保健上花費佔 GDP 的 2.5%，而他們的 GDP 是我們的四分之一。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2678s" target="_blank" rel="noopener noreferrer">44:38</a> 所以他們的醫療支出大概只有我們的 1/40。所以他們有全民健保，但在我們看來等於沒有醫療照護。對。而他們現在正在研發 AI 醫生。是啊。那簡直就像個奇蹟。這 真的是個奇蹟。對美國來說，這件事的另一個面向是，我認為 AI 產業一直以來的核心說詞大概都是：我們會給你物質財富，來換取你的自由、自主權，以及書寫未來的能力。</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2713s" target="_blank" rel="noopener noreferrer">45:13</a> 美國人整體來說已經相當富裕了，但他們非常熱愛自己的自由，以及自我決定未來的能力。所以當 AI 公司暗示出類似「你可以當一隻快樂的寵物」這樣的說法時，對我來說聽起來很可怕。我想這對大多數美國人來說聽起來都很可怕。我覺得這真是令人難以置信地 糟糕的訊息傳遞。嗯，而且方向也錯了，我覺得。對，我正想說這不只是訊息傳遞的問題。把事情往這個方向推動本身就是錯的。所以我想，我們越能向大家展現一個這樣的世界：</p>
+<p><a href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2747s" target="_blank" rel="noopener noreferrer">45:47</a> 人們能夠運用所有需要的 AI 去真正做出貢獻、創造價值，並生活在一個正和社會裡，同時人們依然能透過自己的努力，將它推向重大的方向。我希望、也願意相信那會讓大家對此感覺好得多。對，我覺得這裡很適合做個總結。謝謝你。對，謝謝你。對。</p>
+</article></main>
+<footer>
+<p>本頁為非官方繁體中文翻譯，由 AI 模型翻譯與審校，未經人工校稿，英文來源為機器字幕。原節目版權屬 a16z，僅供閱讀與研究；若有出入，以原片為準。</p>
+</footer>
+</div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="圖片放大檢視"><button type="button" aria-label="關閉放大檢視">關閉（Esc）</button><img src="" alt=""></div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'), big=box.querySelector('img'), btn=box.querySelector('button'), last=null;
+  function open(img){last=img;big.src=img.currentSrc||img.src;big.alt=img.alt;box.classList.add('is-open');btn.focus();}
+  function close(){box.classList.remove('is-open');big.removeAttribute('src');if(last){last.focus();}}
+  document.querySelectorAll('figure img').forEach(function(img){
+    img.addEventListener('click',function(){open(img);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(img);}});
+  });
+  box.addEventListener('click',function(e){if(e.target===box||e.target===btn){close();}});
+  document.addEventListener('keydown',function(e){
+    if(!box.classList.contains('is-open'))return;
+    if(e.key==='Escape'){close();}
+    if(e.key==='Tab'){e.preventDefault();btn.focus();}
+  });
+})();
+</script>
+</body>
+</html>
