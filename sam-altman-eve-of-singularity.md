@@ -28,17 +28,16 @@ Sam Altman 說自己是「天生的技術加速主義者」（[09:46](https://ww
 - **密碼學是第一個例子**：Altman 預期擅長數學的模型會在現行密碼系統裡找到嚴重缺陷，但他不知道有迫在眉睫的危機（[01:48](https://www.youtube.com/watch?v=oXqDllZfe5g&t=108s)）。
 - **時間變怪了**：他說活在奇點裡最奇怪的體驗是時間感（[05:49](https://www.youtube.com/watch?v=oXqDllZfe5g&t=349s)），也說自己已無法對 2029 年做有把握的預測（[30:50](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1850s)）。
 - **想要共同上限**：OpenAI 開始公開 perplexity（衡量模型預測下一個字詞好壞的指標），並主張限制 AI 比人聰明多少；他說這不必是永久上限（[06:49](https://www.youtube.com/watch?v=oXqDllZfe5g&t=409s)、[07:28](https://www.youtube.com/watch?v=oXqDllZfe5g&t=448s)）。
-- **數學是這一年的證據**：他說自己對「電腦能證明什麼」的直覺錯了，並挑戰聽眾找出一位預期模型年底前就做到這些的專家（[17:46](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1066s)、[18:21](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1101s)）。
+- **數學是這一年的證據**：他說自己對這些模型能做什麼的直覺「有點錯」，並挑戰在場的人找出一位預期模型年底前就做到這些的專家（[17:46](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1066s)、[18:21](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1101s)）。
 - **更像文藝復興**：他說這會比較像文藝復興，而不是工業革命，至少如果一切順利（[22:36](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1356s)）；並說 AI 會大幅通縮，生活品質上升（[26:04](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1564s)）。
 - **agent 群**：他認為大量 agent（能自己分步驟做事的 AI 程式）以低中心化方式協作，是一條新增的擴張軸線（[32:22](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1942s)）。
 - **機器人還沒有 ChatGPT 時刻**：要讓人看到、相信它是真的、能互動（[40:40](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2440s)）。
-- **讀的時候要記得**：Altman 是 OpenAI 執行長；節目由 a16z 製作，說明欄聲明 a16z 及關係企業可能持有所討論公司的投資。
 
 ## 講者是誰，站在什麼位置
 
-Sam Altman 是 OpenAI 執行長；Ben Horowitz 是創投公司 a16z 的共同創辦人；Erik Torenberg 是這個節目的主持人。影片說明欄寫著：a16z 及關係企業可能持有所討論公司的投資。所以 Altman 講的是公司負責人對自家政策的說法，Horowitz 與 Torenberg 的看法也都來自投資產業鏈上的人。
+Sam Altman 是 OpenAI 執行長；Ben Horowitz 是創投公司 a16z 的共同創辦人；Erik Torenberg 是這個節目的主持人。影片說明欄寫著：a16z 及關係企業可能持有所討論公司的投資。所以 Altman 講的是公司負責人對自家政策的說法，Horowitz 是投資人，節目也由 a16z 製作，兩邊都不是旁觀者。
 
-影片前 1 分 15 秒是預告，多半取自後面的對談，另含取自他處的新聞與活動片段；開頭那句「We are on the eve of the singularity」，正片出處是 Altman 在 35:43 的話（見第六節）。本文引用的時間戳都指向正片。
+影片前 1 分 15 秒是預告，本文引用的時間戳都指向正片。
 
 ## 一、先從密碼學談起：數學進步，舊鎖不一定撐得住
 
@@ -65,7 +64,7 @@ Horowitz 把重點放在速度：以前靠人類智慧，至少能預期節奏�
 
 這一節是整場對談的主軸。
 
-Altman 先說，OpenAI 開始公開自家模型的 perplexity，好讓人感覺到模型變聰明的速度（[06:19](https://www.youtube.com/watch?v=oXqDllZfe5g&t=379s)）。接著是他的主張：**社會會想要一個限制，約束模型比人聰明多少**，這樣人才能理解發生了什麼、做出像樣的預測；無法完全理解的東西，也可能更難控制（[06:49](https://www.youtube.com/watch?v=oXqDllZfe5g&t=409s)）。他補充這不必是永久上限，因為人類也會變聰明，可能靠機器解釋得更好、生物學發現或腦機介面；**他看重的是人與 AI 之間的差距**（[07:28](https://www.youtube.com/watch?v=oXqDllZfe5g&t=448s)）。
+Altman 先說，OpenAI 開始公開自家模型的 perplexity，好讓人感覺到模型變聰明的速度（[06:19](https://www.youtube.com/watch?v=oXqDllZfe5g&t=379s)）。接著是他的主張：**他認為社會會想要一個限制，約束模型比人聰明多少**，這樣人才能理解發生了什麼、做出像樣的預測；無法完全理解的東西，也可能更難控制（[06:49](https://www.youtube.com/watch?v=oXqDllZfe5g&t=409s)）。他補充這不必是永久上限，因為人類也會變聰明，可能靠機器解釋得更好、生物學發現或腦機介面；**他看重的是人與 AI 之間的差距**（[07:28](https://www.youtube.com/watch?v=oXqDllZfe5g&t=448s)）。
 
 > 重點：Altman 提出兩條對他最重要的原則：人要穩穩掌握未來；權力不要過度集中在單一模型、公司或個人（[08:02](https://www.youtube.com/watch?v=oXqDllZfe5g&t=482s)）。
 
@@ -74,19 +73,19 @@ Altman 用「多元主義的精神」與「多家前沿公司、開源也是其�
 ![圖：Altman 說的兩條原則，與「共同上限」所處的位置。](images/fig-limits-zh.svg)
 *圖：依 Altman 在對談中的說法整理，不代表 OpenAI 政策全文。*
 
-Torenberg 提到 Dwarkesh 前一天發表的提案：要求實驗室在用模型做 RSI 之前，先讓公眾使用（[09:00](https://www.youtube.com/watch?v=oXqDllZfe5g&t=540s)）。Altman 的回答是：「我不確定這個方法，但我同意目標」。他更在意的是「共同上限」，也就是整個產業同意要走多快、走多遠，比「大家先用過再拿去做自動化研究」更重要，但他對更好的點子保持開放（[09:18](https://www.youtube.com/watch?v=oXqDllZfe5g&t=558s)、[10:22](https://www.youtube.com/watch?v=oXqDllZfe5g&t=622s)）。
+Torenberg 提到 Dwarkesh Patel 前一天發表的提案：要求實驗室在用模型做 RSI 之前，先讓公眾使用（[09:00](https://www.youtube.com/watch?v=oXqDllZfe5g&t=540s)）。Altman 的回答是：「我不確定這個方法，但我同意目標」。他更在意的是「共同上限」，也就是整個產業同意要走多快、走多遠，比「大家先用過再拿去做自動化研究」更重要，但他對更好的點子保持開放（[09:18](https://www.youtube.com/watch?v=oXqDllZfe5g&t=558s)、[10:22](https://www.youtube.com/watch?v=oXqDllZfe5g&t=622s)）。
 
 談到 OpenAI 自己的做法，Altman 說在公開 perplexity 之後，「本週稍早」發表了一份提案：以 perplexity 為依據的上限，並依安全疑慮與「人類與 AI 的智慧差距」來控管；他們正與其他實驗室討論，也在擬定更具體的方案，這不會是唯一有效的辦法，但他對達成協議「合理樂觀」（[14:31](https://www.youtube.com/watch?v=oXqDllZfe5g&t=871s)、[15:08](https://www.youtube.com/watch?v=oXqDllZfe5g&t=908s)）。
 
-Horowitz 在中間轉述了與 Demis（Hassabis）的對話：Demis 說 DeepMind 曾提出自我改進的想法，後來退開了，因為不走那條路也能得到很多好處。Horowitz 說這讓他有點意外，也讓他覺得在解決眼前問題之前就把智慧再推得更遠，越來越有點令人擔心；但難處是不能只有一家停下來，得連 OpenAI、Anthropic 和世界各地的實驗室一起（[12:56](https://www.youtube.com/watch?v=oXqDllZfe5g&t=776s)、[14:03](https://www.youtube.com/watch?v=oXqDllZfe5g&t=843s)）。
+Horowitz 在中間轉述了與 DeepMind 的 Demis Hassabis 的對話：Demis 說 DeepMind 曾提出自我改進的想法，後來退開了，因為不走那條路也能得到很多好處。Horowitz 說這讓自己有點意外，也讓自己覺得在解決眼前問題之前就把智慧再推得更遠，越來越有點令人擔心；但難處是不能只有一家停下來，得連 OpenAI、Anthropic 和世界各地的實驗室一起（[12:56](https://www.youtube.com/watch?v=oXqDllZfe5g&t=776s)、[14:03](https://www.youtube.com/watch?v=oXqDllZfe5g&t=843s)）。
 
 ## 四、數學是這一年的證據
 
-談到數學，Altman 的說法有個轉折：用最新的內部模型時，他感覺到「**我們對這些模型能做什麼、不能做什麼的直覺，根本是錯的**」；一年前他會說，沒有電腦能向你證明某件事「無法被任何計算破解」，現在他對這類問題抱持不可知（[17:46](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1066s)、[18:01](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1081s)）。他接著挑戰聽眾：找一位 AI 或數學專家，說他預期模型在今年年底前做到這些（[18:21](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1101s)）。照 Horowitz 的說法，他和數學教授聊過，他們原本都不這麼認為；Torenberg 接著說，教授們的說法是模型做不出突破、沒有創造力（[18:28](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1108s)、[18:36](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1116s)）。
+談到數學，Altman 的說法有個轉折：用最新的內部模型時，他感覺到「**我們對這些模型能做什麼、不能做什麼的直覺，有點錯了**」；一年前他會說，沒有電腦能向你證明某件事「無法被任何計算破解」，現在他對這類問題抱持不可知（[17:46](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1066s)、[18:01](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1081s)）。他接著挑戰在場的人：找一位 AI 或數學專家，說他預期模型在今年年底前做到這些（[18:21](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1101s)）。照 Horowitz 的說法，他和數學教授聊過，他們原本都不這麼認為；Torenberg 接著說，教授們的說法是模型做不出突破、沒有創造力（[18:28](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1108s)、[18:36](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1116s)）。
 
 Horowitz 說這是另一種智慧，因為「沒有人類會寫出 25 萬頁的證明」（[18:45](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1125s)）。Altman 接著說，看著機器「幾個小時左右就吐出一千萬行以上的 Lean（數學證明的形式化驗證語言）驗證」，會覺得這裡有個不同的東西（[18:57](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1137s)）。這兩個數字都是口頭舉例，影片沒有指名成果（落差見第九節）。
 
-Horowitz 還說，人類的數學解法「必須優雅」，對機器來說優雅卻不是一件事；他公司裡的數學教授對應用數學特別興奮，因為既然理論被證明了，「可以拿來做什麼」變得更寬廣；他並說，重要的理論數學突破已經「幾十年」沒有出現了（他自己加了「某種程度上」的限定）（[19:09](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1149s)、[19:21](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1161s)、[19:38](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1178s)）。他也提到，整個線上社會可能因此有風險，那就沒那麼有趣了（[19:54](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1194s)）。
+Horowitz 還說，人類的數學解法「必須優雅」，對機器來說優雅卻不是一件事；他公司裡的數學教授對應用數學特別興奮，因為既然理論被證明了，「可以拿來做什麼」變得更寬廣；他並說，重要的理論數學突破已經「幾十年」沒有出現了（他自己加了「某種程度上」的限定）（[19:09](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1149s)、[19:21](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1161s)、[19:38](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1178s)）。Horowitz 另外提到，整個線上社會可能有風險，並說那就沒那麼有趣了（[19:54](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1194s)）。
 
 ## 五、新文藝復興，還是工業革命的重演
 
@@ -98,16 +97,16 @@ Altman 建議 Horowitz 也讀讀文藝復興。
 
 > 重點：Altman：「我認為這會比較像文藝復興，而不是工業革命，至少如果一切順利的話」（[22:36](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1356s)）
 
-Horowitz 說，**文藝復興是社會重組，不只是技術突破**；Altman 補充，那是社會重組、大量科學進展、新舊想法的組合、許多領域同時出現的創造力爆發（[22:47](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1367s)）。他說經歷工業革命的人覺得有趣、陌生又可怕，也很高興有了物質豐裕，但在工廠輪著瘋狂的班、做不用動腦的事，或許讓人覺得更不像人（[23:34](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1414s)）。Horowitz 接話：這裡也會有一些這種轉變（[23:43](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1423s)）。
+Horowitz 說，**文藝復興是社會重組，不只是技術突破**；Altman 補充，那是社會重組、大量科學進展、新舊想法的組合、許多領域同時出現的創造力爆發（[22:47](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1367s)）。Altman 還說，經歷工業革命的人覺得有趣、陌生又可怕，也很高興有了物質豐裕，但在工廠輪著瘋狂的班、做不用動腦的事，或許讓人覺得更不像人（[23:34](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1414s)）。Horowitz 接話：這裡也會有一些這種轉變（[23:43](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1423s)）。
 
 ![示意圖：左側是工廠流水線上整齊排列的人影，右側是廣場上各自做不同事的人群。](images/fig-renaissance-16x9.webp)
 *插圖（AI 生成）：概念示意，不是史實場景。*
 
 Horowitz 的看法是，工業革命讓人高度專業分工，現在有了 AI，「每個人什麼都能做，每個人都是文藝復興人」；但像他這個年紀的人要重新適應，「有點像離開農場去福特上班」。Altman 說農場、工廠和現代生活都不輕鬆，「我不覺得人生應該是輕鬆的」；他更在意的是人們希望事情變好、有更多選項空間、能在更高的層次貢獻（[24:07](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1447s)、[24:30](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1470s)）。
 
-依 Altman 的說法，看人第一次用 AI 是他最大的樂趣之一：把從沒用過 AI 的孩子，或一位 85 歲長輩放在 ChatGPT 的語音模式前，「他們開始做出很驚人的事」，這會比任何先前的技術都更容易學、更容易創造價值（[25:11](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1511s)）。
+依 Altman 的說法，看人第一次用 AI 是他最大的樂趣之一：把從沒用過 AI 的孩子，或一位 85 歲長輩放在 ChatGPT 的語音模式前，「他們開始做出相當驚人的事」，他認為這會讓人覺得比任何先前的技術都更容易學、更容易創造價值（[25:11](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1511s)）。
 
-他對經濟的粗略圖像是 AI「大幅通縮」：Horowitz 接著說社會會變得「富裕很多」，Altman 補成「感覺富裕很多」；GDP 也許會下降，但那可能是個很糟的指標，**人的實質生活品質會大幅上升**；二三十年後的人會「不相信我們過得多糟」，甚至覺得比被開黑啤酒更糟（[26:04](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1564s)）。Torenberg 問，孩子們會覺得 2026 年的什麼最難相信？Altman 舉的是「你竟然會得感冒和流感」，還有每天單程通勤一個半小時、不是良性掙扎的苦工（[26:50](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1610s)、[27:30](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1650s)）。他也說，談工作價值時容易忘記多數人其實不愛自己的工作（[27:45](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1665s)）。
+Altman 對經濟的粗略圖像是 AI「大幅通縮」：Horowitz 接著說社會會變得「富裕很多」，Altman 補成「感覺富裕很多」；GDP 也許會下降，但那可能是個很糟的指標，**人的實質生活品質會大幅上升**；二三十年後的人會「不相信我們過得多糟」，甚至覺得比被開黑啤酒更糟；他接著說「我希望那是真的」（[26:04](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1564s)）。Torenberg 問，孩子們會覺得 2026 年的什麼最難相信？Altman 舉的是「你竟然會得感冒和流感」，還有每天單程通勤一個半小時、不是良性掙扎的苦工（[26:50](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1610s)、[27:30](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1650s)）。他也說，談工作價值時容易忘記多數人其實不愛自己的工作（[27:45](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1665s)）。
 
 被問到 AI 做得比人好之後，人會專精什麼，Altman 說他不想講得太具體，但有一點很確定：人們在乎別人，很多情境你要的是人而不是機器。他不認為世界想看 AI 網紅，也不認為 YouTuber 會被自己的 AI 版本取代（[29:00](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1740s)、[29:29](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1769s)）。他同時希望人類除了陪伴與娛樂，還能創造實用價值（[29:52](https://www.youtube.com/watch?v=oXqDllZfe5g&t=1792s)）。
 
@@ -122,13 +121,13 @@ Torenberg 問起 agent 群：它是這次數學突破的主要原因之一，接
 
 Torenberg 接著說：有一小群重度使用者獲得極大的價值並花很多錢，但整體經濟還沒有擴散；他舉的是 Stripe 約花 1%、一般公司約 0.1%、實驗室則是兩位數且持續增加（[33:55](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2035s)）。Altman 預期大家都會大幅增加：不太用的公司會多用很多，做科學前沿的公司會用得「瘋狂地多」。他覺得我們在「野心的規模」上還不夠有創意，所以還看不出用量會多集中；但他最興奮的是「一年做出一千年或一百年的科學」，那需要大量算力，所以大致仍會是少數人用得特別多的型態（[34:32](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2072s)、[34:51](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2091s)）。
 
-市場的預測分歧很大，Torenberg 的描述是：華爾街彷彿認為泡沫要破，舊金山在談「RSI 前夕」（[35:20](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2120s)）。Altman 先說「你剛才說的每一種，我都能指出一些真實的成分」，接著說：「**我認為舊金山那群人是對的，我們正處在奇點前夕**」（[35:43](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2143s)）。他最難接受的，是同時對「超級智慧明年就到」有很強的預測、又能確切告訴他經濟會怎麼走的人（[36:16](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2176s)）。
+市場的預測分歧很大，Torenberg 的描述是：華爾街彷彿認為這一波已經結束、程式碼的報酬在遞減，舊金山在談「RSI 前夕」（[35:20](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2120s)）。Altman 先說「你剛才說的每一種，我都能指出一些真實的成分」，接著說：「**我認為舊金山那群人是對的，我們正處在奇點前夕**」（[35:43](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2143s)）。他最難接受的，是同時對「超級智慧明年就到」有很強的預測、又能確切告訴他經濟會怎麼走的人（[36:16](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2176s)）。
 
 Altman 另外提到，那些「三位創辦人加一大群 agent」的新創是研究未來公司型態的好對象；一年前最深信 AI 的新創都還沒到那一步，現在有些真的到了（[36:31](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2191s)）。Horowitz 說，依他所見，「已經沒有長期了」。Altman 以前是投資人，他說如果現在還在投資，會對把資金鎖十年很不安，問 Horowitz 怎麼看；Horowitz 回答：現在熱門的領域可能很快消失，但創辦人似乎都意識到了，併購大增，SaaS 末日論（SaaSpocalypse）的緩衝期比外界以為的長（[37:14](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2234s)、[37:46](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2266s)、[38:49](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2329s)）。
 
 ## 七、機器人：還沒有它的 ChatGPT 時刻，以及「別發瘋」
 
-機器人這一塊，Horowitz 說他們看過那麼多機器人模型，然後「Astra」突然在機器人能力上勝過其他人，是真正的意外；他說他們沒投多少機器人公司，做過 World Labs，後來賣給了 AMD，他稱那同樣令人震驚（[39:33](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2373s)、[39:54](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2394s)）。Altman 回應：Astra 的機器人能力連他們自己也感到意外，下一個模型還會再有一次意外（[39:43](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2383s)、[40:20](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2420s)）。
+機器人這一塊，Horowitz 說他們看過那麼多機器人模型，然後「Astra」（依語境指 OpenAI 的模型，推斷依據見第九節）突然在機器人能力上勝過其他人（[39:33](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2373s)）。Altman 接話：這對他們自己也是個真正的意外，下一個模型還會再有一次意外（[39:43](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2383s)、[40:20](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2420s)）。Horowitz 說他們沒投多少機器人公司，做過 World Labs，後來賣給了 AMD，他稱那同樣令人震驚（[39:54](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2394s)）。
 
 那麼機器人的 ChatGPT 時刻會長怎樣？Altman 說，ChatGPT 之所以成功，是因為人可以真的和它互動，而且相信那是真的，不是排練過的腳本演示；機器人版本會是「**給機器人一個任務，看它完成**」，不一定要親臨現場，用直播也可以，但必須讓人感到驚人、互動、真實，因為大家已經對機器人跳舞麻痺了（[40:40](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2440s)、[40:57](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2457s)）。
 
@@ -138,7 +137,7 @@ Torenberg 提到他和 Altman 有同一位教練 Joe Hudson，問 Altman 自己�
 
 Torenberg 的問題是：美國在 AI 情緒上比中國和其他一些國家都低，原因是什麼、可以做什麼？Altman 說他看過一張圖，一個軸是國家財富，另一個軸是個人主義到集體主義的光譜：越富有、越個人主義，越不喜歡 AI；他說自己完全沒驗證過，但覺得有意思也可信，並強調「不是完美的相關」，可能只是人們隨手猜的（[43:02](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2582s)、[43:20](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2600s)、[43:45](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2625s)）。
 
-他自己的解釋是：**美國人覺得自己在 AI 面前有很多可能失去的，較貧窮國家的人則有更多可得**（[43:58](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2638s)）。Horowitz 插話：沒有自由也沒有財富的人，聽到 AI 大概是好事；Altman 接著說，即使是「我連最基本的醫療都負擔不起」，也會想「我接受」（[44:10](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2650s)）。Horowitz 再舉墨西哥為例：他說墨西哥醫療支出占 GDP 2.5%、GDP 約為美國的四分之一、整體花費約為美國的四十分之一，所以「他們有我們認為等於沒有的全民健保」，現在正在做 AI 醫生，像是奇蹟（[44:27](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2667s)）。
+他自己的解釋是：**許多美國人覺得自己在 AI 面前有很多可能失去的，較貧窮國家的人則有更多可得**（[43:58](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2638s)）。Horowitz 插話：沒有自由也沒有財富的人，聽到 AI 大概是好事；Altman 接著說，即使是「我連最基本的醫療都負擔不起」，也會想「我接受」（[44:10](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2650s)）。Horowitz 再舉墨西哥為例：他說墨西哥醫療支出占 GDP 2.5%、GDP 約為美國的四分之一、整體花費約為美國的四十分之一，所以「他們有我們認為等於沒有的全民健保」，現在正在做 AI 醫生，像是奇蹟（[44:27](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2667s)）。
 
 Altman 另一個說法更尖銳：AI 產業的基本推銷詞，聽起來像「我們給你物質財富，換你的自由、能動性與書寫未來的能力」；美國人普遍已經相當富有，但很珍惜自由與自決。**如果 AI 公司傳達的是「你可以當一隻快樂的寵物」，那對多數美國人聽起來很糟**（[44:55](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2695s)、[45:20](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2720s)）。Horowitz 說那是糟糕的訊息，而且是糟糕的方向；Altman 贊同（[45:35](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2735s)）。Altman 希望人們看到的是這樣的世界：用上所有需要的 AI 去貢獻、創造價值，在正和的社會裡仍能用自己的工作把事情推向大方向（[45:47](https://www.youtube.com/watch?v=oXqDllZfe5g&t=2747s)）。
 
@@ -163,7 +162,7 @@ Altman 另一個說法更尖銳：AI 產業的基本推銷詞，聽起來像「�
 
 核心主張仍是第三節那道約束 AI 比人聰明多少、由產業共同訂的上限，現階段正與其他實驗室討論；他說這不必是永久上限。
 
-他沒有說死的部分更值得留意：**上限怎麼訂、具體提案長什麼樣，他說還在擬**；他舉的數學證據是口頭舉例，沒有指名成果；對 agent 群、機器人與公眾情緒，他給的是方向與假設，不是已驗證的結論。讀他的話時，可以把它當成 **OpenAI 執行長現在怎麼想**，而不是現況報告。
+他沒有說死的部分更值得留意：**上限怎麼訂、具體提案長什麼樣，他說還在擬**；他舉的數學證據是口頭舉例，沒有指名成果；對 agent 群、機器人與公眾情緒，他給的是方向與假設。讀這篇時，把它當成 **OpenAI 執行長現在怎麼想**。
 
 ## 製作說明
 
